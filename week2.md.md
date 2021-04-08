@@ -1,18 +1,18 @@
 
 HTML
 1.element :
-<h1>…</h1>第一層<h2>…</h2>第二層<h3>….以此類推
+//<h1>…</h1>第一層<h2>…</h2>第二層<h3>….以此類推
 
-<p>…</p>是段落 //會換行，在裡面換行和空白也不會換
+//<p>…</p>是段落 //會換行，在裡面換行和空白也不會換
 要在裡面空白要用&nbsp;一個空白一次
 
 2.attribute :
 
-<a href=”https:……….”></a>  //a代表超連結， href = hyper link reference
+//<a href=”https:……….”></a>  //a代表超連結， href = hyper link reference
 
-<html lang=”en-US”>//指定語言:英文
+//<html lang=”en-US”>//指定語言:英文
 
-<p title=”….”>000</p> || <h1 title=”….”>000</h1>   //會在數標移道000時做出….的補充
+//<p title=”….”>000</p> || <h1 title=”….”>000</h1>   //會在數標移道000時做出….的補充
 
 通常attribute後是雙引號，但想在內容(…)裡打雙引號可以在attribute後名用單引號 EX:’….”…”….’
 

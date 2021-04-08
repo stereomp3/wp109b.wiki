@@ -226,5 +226,5 @@ cd .. : 回到上一層  // ../是回到上一層，打資料夾名是去到下�
 cd name : 到name的資料夾
 ls : 顯示根目錄(當前資料夾)裡的物件
 cat fileName : 可以將fileName的內容顯示
-
+<hr/><hr/>
 Please download [網頁設計第二周.docx](https://github.com/stereomp3/wp109b/tree/main/week2) to see the content of homework, thanks.

@@ -8,11 +8,11 @@ h1…/h1第一層h2.../h2第二層h3….以此類推
 
 2.attribute :
 
-<a href=”https:……….”></a>  //a代表超連結， href = hyper link reference
+a href=”https:……….”/a  //a代表超連結， href = hyper link reference
 
-<html lang=”en-US”>//指定語言:英文
+html lang=”en-US”//指定語言:英文
 
-<p title=”….”>000</p> || <h1 title=”….”>000</h1>   //會在數標移道000時做出….的補充
+p title=”….”000/p || h1 title=”….”000/h1   //會在數標移道000時做出….的補充
 
 通常attribute後是雙引號，但想在內容(…)裡打雙引號可以在attribute後名用單引號 EX:’….”…”….’
 

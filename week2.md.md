@@ -1,4 +1,5 @@
-
+Please download [網頁設計第二周.docx](https://github.com/stereomp3/wp109b/tree/main/week2) to see the content of homework, thanks.
+<hr/><hr/>
 HTML
 1.element :
 h1…/h1第一層h2.../h2第二層h3….以此類推

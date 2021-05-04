@@ -70,3 +70,4 @@ str.substring(indexStart[, indexEnd]) : 第二個參數是結尾的位置<br>
 'a'<br>
 > s.slice(3) // 切出第 3 個之後的內容<br>
 'DEfg'<br>
+[JavaScript 的字串](http://programmermedia.org/root/%E9%99%B3%E9%8D%BE%E8%AA%A0/%E6%9B%B8%E7%B1%8D/JavaScript/%E5%9F%BA%E7%A4%8E/string.md)

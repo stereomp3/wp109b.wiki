@@ -5,7 +5,7 @@ javascript 語言中的字串，基本上您可以想像為一個《字元陣列
 接著、還是讓我們用交談的方式，先練習一下字串的操作方式！
 
 字串操作
-'''
+```
 $ node
 > x = "hello"
 'hello'
@@ -28,14 +28,14 @@ undefined
 > x
 'hello world'
 >
-'''
+```
 字串函數
 javascript 的字串有兩個函數可以用來取出子字串，一個是 substr, 另一個是 substring, 這兩個函數的第二個參數意義不同，其函數規格如下所示：
 
 str.substr(start[, length]) : 第二個參數是長度
 str.substring(indexStart[, indexEnd]) : 第二個參數是結尾的位置
 字串操作：
-'''
+```
 > x = "0123456789"
 '0123456789'
 > x.substr(3,2) // 從第 3 個開始取出長度為 2 的子字串。
@@ -72,5 +72,5 @@ str.substring(indexStart[, indexEnd]) : 第二個參數是結尾的位置
 'a'
 > s.slice(3) // 切出第 3 個之後的內容
 'DEfg'
-'''
+```
 [JavaScript 的字串](http://programmermedia.org/root/%E9%99%B3%E9%8D%BE%E8%AA%A0/%E6%9B%B8%E7%B1%8D/JavaScript/%E5%9F%BA%E7%A4%8E/string.md)

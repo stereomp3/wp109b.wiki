@@ -196,3 +196,4 @@ TypeError: "abc".push is not a function<br>
 4<br>
 
 所以在使用 javascript 裡面，記得不要把字串誤以為是陣列來用喔！
+[JavaScript 的陣列](http://programmermedia.org/root/%E9%99%B3%E9%8D%BE%E8%AA%A0/%E6%9B%B8%E7%B1%8D/JavaScript/%E5%9F%BA%E7%A4%8E/array.md)

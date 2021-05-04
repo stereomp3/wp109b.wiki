@@ -179,20 +179,20 @@ D:\jsbook>node array2D<br>
 
 以下是一個誤用的範例：<br>
 
-D:\cccwd2\file\jsh\code>node
-> "abc".push("d")
-TypeError: "abc".push is not a function
-    at repl:1:7
-    at REPLServer.defaultEval (repl.js:248:27)
-    at bound (domain.js:280:14)
-    at REPLServer.runBound [as eval] (domain.js:293:12)
-    at REPLServer.<anonymous> (repl.js:412:12)
-    at emitOne (events.js:82:20)
-    at REPLServer.emit (events.js:169:7)
-    at REPLServer.Interface._onLine (readline.js:210:10)
-    at REPLServer.Interface._line (readline.js:549:8)
-    at REPLServer.Interface._ttyWrite (readline.js:826:14)
-> ["a", "b", "c"].push("d")
+D:\cccwd2\file\jsh\code>node<br>
+> "abc".push("d")<br>
+TypeError: "abc".push is not a function<br>
+    at repl:1:7<br>
+    at REPLServer.defaultEval (repl.js:248:27)<br>
+    at bound (domain.js:280:14)<br>
+    at REPLServer.runBound [as eval] (domain.js:293:12)<br>
+    at REPLServer.<anonymous> (repl.js:412:12)<br>
+    at emitOne (events.js:82:20)<br>
+    at REPLServer.emit (events.js:169:7)<br>
+    at REPLServer.Interface._onLine (readline.js:210:10)<br>
+    at REPLServer.Interface._line (readline.js:549:8)<br>
+    at REPLServer.Interface._ttyWrite (readline.js:826:14)<br>
+> ["a", "b", "c"].push("d")<br>
 4<br>
 
 所以在使用 javascript 裡面，記得不要把字串誤以為是陣列來用喔！

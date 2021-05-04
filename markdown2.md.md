@@ -5,10 +5,10 @@ javascript 語言中的字串，基本上您可以想像為一個《字元陣列
 接著、還是讓我們用交談的方式，先練習一下字串的操作方式！
 
 字串操作
-$ node
-> x = "hello"
-'hello'
-> x.length
+$ node<br>
+> x = "hello"<br>
+'hello'<br>
+> x.length<br>
 5
 > x[3]
 'l'

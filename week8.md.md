@@ -1,49 +1,51 @@
+Please download [網頁設計第六次上課.docx](https://github.com/stereomp3/wp109b/tree/main/week8) to see the content of homework, thanks.
+<hr/><hr/>
+
+[課後練習參考範例:字串](markdown2.md)
+<br>
+[課後練習參考範例:矩陣](markdown3.md)
+
 ```
-網頁設計要加入JavaScript的功能，要用<script>…</script>
-如果要寫在網頁上就要加
+JavaScript 基礎 + deno
+
+Javascript history
+1995最好的瀏覽器公司是netscape，微軟害怕這個然後就有了IE
+在這個時候netscape推出Javascript，但netscape後來倒了，之後由AOL接手
+但也營運不了，所以最後送給營運原始碼的組織。
+後來netscape就變成Moeilla，也可以說是firefox。
+Javascript只花了10天完成，後續大家可以再改，但不容易(因為不是私人的)，要經由投票後才可，每年都會有些微改動
+
+Vue.js/React.js是現在流行的框架，但不適合初學著，語法會變很難
+Vanilla(香草).js 原生的javascript，不用安裝，是騙人的網站  0byte
+
+
+基本語法
+console.log(“”);  就是等於 C裡面的printf(“”);
+變數一律採用var 
+console.log可以直接放變數(不加’’或””)
+在Javasript一樣可以用break, continue
+Javasript 的for可以用不一樣的格式(跟phython較像)
  
-JavaScript可以嵌在HDML裡
+這個意思是把a裡面的元素一個一個印出來，%s(印字串)加了=後面不會有空格，如果止寫console.log(“o=”,o)，=後面會多一個空格
  
-Console.log只會出現在開發人員工具的Console裡，不會出現在網頁上
+上面的這個是in
+會把變數i帶入索引值(0,1,2,3…)，a[i]代表a的第i個(=of)
+A的大小就代表他要跑幾次
 
-ARRAY
- 
-JavaScript的陣列用[]夸起來(C用{})，用a.length可以取得列數(2)
-而a[0].length是取得列(0)裡面的字數(3)
-
+不用宣告型態的就是動態語言
 
 
 
-
-
-
-
-
-FUCNTION
- 
-“+p+”打印出p的值和夸號(+是代表加左右邊的符號)
+以下網址可以在開發人員工具中操作，學習
+programmermedia.org/root/陳鍾誠/書籍/JavaScript/基礎/string.md?fbclid=IwAR1QLCsv1TfScre0PPeh_LjiyIGL84d6-FXKQcmURvPcWfuiRiSfY-BpmxQ
+programmermedia.org/root/陳鍾誠/書籍/JavaScript/基礎/array.md
 
  
-匿名函數把名字塞到funtion前面(add)
+list.push代表把物件推到最後面
+list.join(‘a’)代表每個物件加上’a ’
 
- 
-JavaScript的語法很隨性，一種問題可以用10種不同的寫法，而且分號可加可不加，像Phython，C就比較嚴謹。
-逗號會有空格，而+m代表會緊跟在後面 (而且這裡的字還不會有顏色欸!)
+ascii codes和 Unicode 前128碼相同
 
- 
-函數不會改變廣域變數的值，只是改到複製的值，原本的值不變。
-而陣列就好像指標，複製位置，改的是位置裡的值。
- 
-一個函數可以當參數，Funtion裡面的接收值可以接收函數，但Funtion要return函數型式，而且只能填函數
- 
-上面這個是用函數帶入參數，讓f===add函式
+==是值相等但型態可以不相等，===是值相等型態也相，Javascript中用===較多
 
-微分和積分為甚麼要放在一起??
- 
-微積分基本定理 :　微分再積分就會等於他自己
- 
-上方的圖左半邊是積分，右半邊是微分
-微分的基本公式 {f(x+Δx)-f(x)}/ Δx ，Δx代表很微小的距離，微分主要是求斜率
-而積分是求面積，上圖左上方的F()代表0到x的面積，而我們再把這F帶入微分公式(右下)就會得到{F(x+Δx)-F(x)}/ Δx，也就是圖中x到Δx的面積
-，會等於{f(x)* Δx}/ Δx也就是f(x)。(”等於{f(x)* Δx}/ Δx” 最後這個我不懂，為什麼要除Δx ?)
 ```

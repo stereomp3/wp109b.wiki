@@ -69,7 +69,80 @@ JavaScript的語法很隨性，一種問題可以用10種不同的寫法，而�
 x慢慢累加，一次加dx，面積也一次加f(x)*dx
 
 
-2.00.00
+下面是each(自定義funtion)的用法，較為進階
+以函數為參數
+ 
+ 
+上面兩張圖的輸出是一樣的，差在一個是用in，一個是用of
+
+a的大小就代表他要跑幾次。如果是矩陣，有多少個元素就跑幾次
+in會把變數(i)帶入索引值(0,1,2,3…)，a[i]代表a的第i個(=of)
+of意思是把a裡面的元素(x)一個一個帶入函式
+用in和of下面的裡面的變數型態就是array( [] )
+ 
+map(function, array)，push是把a矩陣推到ma矩陣裡(push把最後一位增加)
+ (用另一個存變化的值)
+最後再回傳ma值，
+
+ 
+run其實沒做什麼，就只是把東西印出來
+
+
+
+
+
+
+
+
+物件導向
+ 
+ 
+ 
+
+
+ 
+可以透過新增矩陣，增加其他物件到另一個物件裡面
+
+this是指自己函式加上.什麼，就是指物件裡的東西
+Javascript在寫物件時可以用建構函數(constructor)(這個也算自定義)
+EX:
+class Circle {
+  constructor(r) {
+    this.r = r
+  }
+  area() {
+    return 3.14*this.r*this.r;
+  }
+}
+
+var c1 = new Circle(1)
+console.log("c1.r=%d", c1.r);
+console.log("c1.area()=%d", c1.area());
+var c2 = new Circle(2)
+console.log("c2.area()=%d", c2.area());
+執行結果
+csienqu-teacher:object csienqu$ node circleClass
+c1.r=1
+c1.area()=3.14
+c2.area()=12.56
+
+用constructor把變數丟到物件(this)裡面，要用時，直接呼叫var x = circle(?)
+就可以把變數丟到函式裡面。
+每次呼叫class裡的東西，要先宣告
+***重點!!!
+MainGame/*class名稱，可以視作一種種類(int之類的)*/  mainGame/*宣告名稱*/
+如果裡面有變數要存取(constructor)，就可以這樣宣告
+MainGame mainGame = new MainGame(0);
+也可以 MainGame = class MainGame(0)//這好像是古老式寫法，不確定
+***重點!!!
+
+ 
+Deno.args會偵測後面打的文字，之後用自訂函式mt帶入Deno.args
+mt函式先把後面打的逐字存到c[]裡，再把這些字依序放入cword
+然後由eword去存取c2e[cword]裡面的英文字//c2e.狗 = dog , c2e[‘狗’] = dog
+之後再push到e[]裡然後回傳，就翻譯完成了(push把最後一位增加)
+再用console.log印出，就完成了只能翻譯有限內容的程式
+
 
 ```
 

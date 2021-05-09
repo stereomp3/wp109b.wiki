@@ -72,3 +72,5 @@ x慢慢累加，一次加dx，面積也一次加f(x)*dx
 2.00.00
 
 ```
+
+[JavaScript 的物件、字典與 JSON](https://programmermedia.org/root/%E9%99%B3%E9%8D%BE%E8%AA%A0/%E6%9B%B8%E7%B1%8D/JavaScript/%E5%9F%BA%E7%A4%8E/object.md)

@@ -73,4 +73,4 @@ x慢慢累加，一次加dx，面積也一次加f(x)*dx
 
 ```
 
-[參考範例JavaScript物件](markdown4.md)
+[參考範例: JavaScript物件](markdown4.md)

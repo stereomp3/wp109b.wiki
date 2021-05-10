@@ -40,9 +40,6 @@ JavaScript的語法很隨性，一種問題可以用10種不同的寫法，而�
 上面這個是用函數帶入參數，讓f===add函式
 
 微分和積分為甚麼要放在一起??
-```
-<img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/01.png" alt="no show">
-```
  
 微積分基本定理 :　微分再積分就會等於他自己
  

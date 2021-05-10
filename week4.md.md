@@ -1,7 +1,6 @@
 Please download [網頁設計第四次上課.docx](https://github.com/stereomp3/wp109b/tree/main/week4) to see the content picture of homework, thanks.
 <hr/><hr/>
 
-```
 # CSS Combinator
 ## 1.	串接樣式 
 型式 : div+空格+?

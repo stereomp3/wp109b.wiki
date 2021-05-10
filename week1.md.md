@@ -64,7 +64,7 @@ HTML : 章節標題共有六種層次，從 h1 到 h6，通常 h1 代表最大�
 
 盡量縮排顯示他的層次
 ```
-<img scr="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%80%E5%91%A8/01.png" alt="error">
+<img scr="https://github.com/stereomp3/wp109b/blob/main/homework/picture/網站設計第一周/01.png" alt="error">
 
 ```
 H是標題 h0字體大小跟p一樣但放在p後面不會跳行 (p是跳行)

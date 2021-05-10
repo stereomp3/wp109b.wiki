@@ -7,8 +7,11 @@ Please download [網頁設計第五次上課.docx](https://github.com/stereomp3/
 ```
 弱型態語言:python, javascript
 不需要宣告變數型態
+```
 
-Introduction
+## Introduction
+
+```
 JavaScript 做的功能大致上都是把網頁的字串塞入，或一掉或修改CSS屬性把影藏便顯示，把顯示變影藏
 ```
  

@@ -74,7 +74,7 @@ P是內容
 [object](連結) 這可以使object點了就可以超連結
 
 ```
-VScode terminal
+#VScode terminal
 
 ```
 cd 資料夾路徑名稱/ : 切換到那個資料夾 

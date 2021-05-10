@@ -9,6 +9,8 @@ Please download [網頁設計第五次上課.docx](https://github.com/stereomp3/
 不需要宣告變數型態
 ```
 
+<hr/>
+
 ## Introduction
 
 ```
@@ -70,6 +72,8 @@ alt= "error"> <br>
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%94%E6%AC%A1%E4%B8%8A%E8%AA%B2/12.png"
 alt= "error"> <br>
   
+<hr/>
+
 ## Where to
 
 ```
@@ -95,6 +99,8 @@ alt= "error"> <br>
 也可以引用其他網站的資料(要完整路徑)
 ```
 
+<hr/>
+
 ## Output
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%94%E6%AC%A1%E4%B8%8A%E8%AA%B2/16.png"
@@ -105,6 +111,8 @@ alt= "error"> <br>
 ```
 這種做法很沒效率
 ```
+
+<hr/>
 
 ## <下面是常用功能>
 
@@ -132,6 +140,8 @@ alt= "error"> <br>
 ```
 這個在開發人員選項做練習，在網頁上(w3school)寫會比較慢
 ```
+
+<hr/>
 
 ## Syntax(語法)
 
@@ -165,10 +175,12 @@ alt= "error"> <br>
 ```
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%94%E6%AC%A1%E4%B8%8A%E8%AA%B2/26.png"
+alt= "error"> <br>
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%94%E6%AC%A1%E4%B8%8A%E8%AA%B2/27.png"
 alt= "error"> <br>
-alt= "error"> <br>
  
+<hr/>
+
 ## VS指令
 
 ```

@@ -10,6 +10,9 @@ Please download [網頁設計第二周.docx](https://github.com/stereomp3/wp109b
 <p>…</p>是段落 //會換行，在裡面換行和空白也不會換
 要在裡面空白要用&nbsp;一個空白一次
 ```
+
+<hr/>
+
 ## 2.attribute :
 ```
 <a href=”https:……….”></a>  //a代表超連結， href = hyper link reference
@@ -20,6 +23,9 @@ Please download [網頁設計第二周.docx](https://github.com/stereomp3/wp109b
 
 通常attribute後是雙引號，但想在內容(…)裡打雙引號可以在attribute後名用單引號 EX:’….”…”….’
 ```
+
+<hr/>
+
 ## 3.paragraphs
 ```
 <hr/> //畫水平線，加/表示直接結束，可加可不加
@@ -28,6 +34,9 @@ Please download [網頁設計第二周.docx](https://github.com/stereomp3/wp109b
 
 <pre>…</pre>  //performat預格式化(不要格式化)怎麼輸入怎麼出來
 ```
+
+<hr/>
+
 ## 4.style
 ```
 Style 可以用在任何有文字的地方 :<h1>,<p>…
@@ -45,6 +54,9 @@ Style 可以用在任何有文字的地方 :<h1>,<p>…
 
 <h1 style=”tect-align:center;”>  //字體向哪裡對齊，向中=center，向左=left (預設)，向右=right
 ```
+
+<hr/>
+
 ## 5.formatting(格式化)
 ```
 可以用在任何有文字的地方 :<h1>,<p>…  
@@ -73,6 +85,9 @@ Style 可以用在任何有文字的地方 :<h1>,<p>…
 <sup> : 上標   
 <img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%8C%E5%91%A8/11.png" alr= "error"> <br>
 
+
+<hr/>
+
 ## 6.quotation引述
 
 ```
@@ -90,10 +105,16 @@ Content
 
 <bdo dir=”…”>…</bdo>  //<bdo>是把整行倒過來，dir是讓…在尾句以(…)顯示
 ```
+
+<hr/>
+
 ## 7.comments 註解
 ```
 <!-- ……… -->  //註解不會顯示猶如// /**/ 幫我們了解成是在幹嘛
 ```
+
+<hr/>
+
 ## 8.colors
 ```
 顏色表示不只可以用#ff6347，也可以用rgb(255,99,71,1)/*Red,Green,Blue*/和
@@ -111,6 +132,9 @@ hsl(9,100%,64%,1)/*美術常用(原型，彩度，亮度，透明度)*/表示
 ?px是外框的厚度，soloid代表外邊是實線，dotted代表外邊是點狀的虛線
 dashed代表外邊是點狀(較長)的虛線
 ```
+
+<hr/>
+
 ## 9.CSS 版面設計
 
 ```
@@ -136,6 +160,8 @@ CSS整體套用就類似上面    EX:
 <img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%8C%E5%91%A8/18.png" alr= "error"> <br>
 <img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%8C%E5%91%A8/19.png" alr= "error"> <br>
  
+
+<hr/>
   
 ## 10.link
 
@@ -166,6 +192,9 @@ link 可以設 target，¬_blank是開新視窗，self在原本地方開，paren
 
 <img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%8C%E5%91%A8/24.png" alr= "error"> <br>
 
+
+<hr/>
+
 ## 11.image
 
 ```
@@ -183,6 +212,8 @@ link 可以設 target，¬_blank是開新視窗，self在原本地方開，paren
 ``` 
 上面是image map，用shap限定形狀再用coord指定位置，來使特定部分才可以超連結(上圖是電腦)，不過這通常需要特殊軟體輔助
 ```
+
+<hr/>
 
 ## 12.table(表格)
 
@@ -211,6 +242,9 @@ tr:nth-child(even) : 使偶數列的做裡面的事
 其他的就在4.style和 8.colors 之間找
 ```
 
+
+<hr/>
+
 ## 13.list
 
 <img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%8C%E5%91%A8/29.png" alr= "error"> <br>
@@ -220,6 +254,9 @@ tr:nth-child(even) : 使偶數列的做裡面的事
 <ol>代表order list(1.2.3….)
 <li>代表list item
 ```
+
+<hr/>
+
 ## 14.block & inline
 
 <img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%8C%E5%91%A8/30.png" alr= "error"> <br>
@@ -234,6 +271,8 @@ tr:nth-child(even) : 使偶數列的做裡面的事
 <span>不會換行in the line
 <div> & <span>常用在排版
 ```
+
+<hr/>
 
 ## 15.form
 <img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%8C%E5%91%A8/32.png" alr= "error"> <br>

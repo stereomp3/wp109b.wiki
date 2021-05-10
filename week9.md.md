@@ -41,7 +41,7 @@ JavaScript的語法很隨性，一種問題可以用10種不同的寫法，而�
 
 微分和積分為甚麼要放在一起??
 ```
-<img src="https://github.com/stereomp3/wp109b/tree/main/homework/picture/01.png" alt="no show">
+<img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/01.png" alt="no show">
 ```
  
 微積分基本定理 :　微分再積分就會等於他自己

@@ -56,4 +56,3 @@ ascii codes和 Unicode 前128碼相同
 
 ==是值相等但型態可以不相等，===是值相等型態也相，Javascript中用===較多
 
-```

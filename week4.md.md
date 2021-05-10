@@ -140,12 +140,15 @@ alt= "error"> <br>
 alt= "error"> <br>
 
 <hr/>
+
 # Pseudo-element(加::)
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%9B%9B%E6%AC%A1%E4%B8%8A%E8%AA%B2/25.png" 
  alt= "error"> <br>
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%9B%9B%E6%AC%A1%E4%B8%8A%E8%AA%B2/26.png" 
  alt= "error"> <br>
+
+<hr/>
 
 # Opacity(透明度)
  
@@ -159,6 +162,8 @@ alt= "error"> <br>
 ```
 後面的都是利用前面教過的東西再組合而成
 ```
+
+<hr/>
 
 # Navigation bar
 
@@ -206,6 +211,8 @@ Horizontal Navbar
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%9B%9B%E6%AC%A1%E4%B8%8A%E8%AA%B2/35.png" 
  alt= "error"> <br>
  
+<hr/>
+
 # Dropdowns
 
 ```
@@ -219,6 +226,8 @@ Horizontal Navbar
 功能表大概都是用這個技巧做的
 ```
 
+<hr/>
+
 # Image Gallery
 
 ```
@@ -230,6 +239,8 @@ Horizontal Navbar
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%9B%9B%E6%AC%A1%E4%B8%8A%E8%AA%B2/37.png" 
  alt= "error"> <br>
  
+<hr/>
+
 # Attr Selector
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%9B%9B%E6%AC%A1%E4%B8%8A%E8%AA%B2/38.png" 
@@ -245,24 +256,34 @@ _top  代表按下去會直接進網頁
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%9B%9B%E6%AC%A1%E4%B8%8A%E8%AA%B2/39.png" 
  alt= "error"> <br>
 
+<hr/>
+
 # Form
 
 ```
 利用input和裡面的padding和border，float…製作
 ```
 
+<hr/>
+
 # Website Layout
 
 ```
 這裡就是考驗排版能力了
 ```
+<hr/>
+
 # CSS Advanced
+<hr/>
+
 # Rounded Corners
  
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%9B%9B%E6%AC%A1%E4%B8%8A%E8%AA%B2/40.png" 
  alt= "error"> <br>
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%9B%9B%E6%AC%A1%E4%B8%8A%E8%AA%B2/41.png" 
  alt= "error"> <br>
+
+<hr/>
 
 # Transitions
  
@@ -271,6 +292,7 @@ _top  代表按下去會直接進網頁
 
 <hr/>
 
+<hr/>
 ## Problem:
  
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%9B%9B%E6%AC%A1%E4%B8%8A%E8%AA%B2/43.png" 

@@ -57,8 +57,8 @@ A的大小就代表他要跑幾次
 ```
 
 以下網址可以在開發人員工具中操作，學習
-programmermedia.org/root/陳鍾誠/書籍/JavaScript/基礎/string.md?fbclid=IwAR1QLCsv1TfScre0PPeh_LjiyIGL84d6-FXKQcmURvPcWfuiRiSfY-BpmxQ
-programmermedia.org/root/陳鍾誠/書籍/JavaScript/基礎/array.md
+(programmermedia.org/root/陳鍾誠/書籍/JavaScript/基礎/string.md?fbclid=IwAR1QLCsv1TfScre0PPeh_LjiyIGL84d6-FXKQcmURvPcWfuiRiSfY-BpmxQ)
+(programmermedia.org/root/陳鍾誠/書籍/JavaScript/基礎/array.md)
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%85%AD%E6%AC%A1%E4%B8%8A%E8%AA%B2/04.png"
 alt= "error">  <br>

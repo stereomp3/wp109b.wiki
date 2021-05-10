@@ -59,7 +59,7 @@ A的大小就代表他要跑幾次
 ```
 
 以下網址可以在開發人員工具中操作，學習<br>
-<a hyper= "programmermedia.org/root/陳鍾誠/書籍/JavaScript/基礎/string.md?fbclid=IwAR1QLCsv1TfScre0PPeh_LjiyIGL84d6-FXKQcmURvPcWfuiRiSfY-BpmxQ"> 123 </a>
+<a href= "programmermedia.org/root/陳鍾誠/書籍/JavaScript/基礎/string.md?fbclid=IwAR1QLCsv1TfScre0PPeh_LjiyIGL84d6-FXKQcmURvPcWfuiRiSfY-BpmxQ"> 123 </a>
 [programmermedia.org/root/陳鍾誠/書籍/JavaScript/基礎/string.md?fbclid=IwAR1QLCsv1TfScre0PPeh_LjiyIGL84d6-FXKQcmURvPcWfuiRiSfY-BpmxQ](programmermedia.org/root/陳鍾誠/書籍/JavaScript/基礎/string.md?fbclid=IwAR1QLCsv1TfScre0PPeh_LjiyIGL84d6-FXKQcmURvPcWfuiRiSfY-BpmxQ)
 <br>
 [programmermedia.org/root/陳鍾誠/書籍/JavaScript/基礎/array.md](programmermedia.org/root/陳鍾誠/書籍/JavaScript/基礎/array.md)

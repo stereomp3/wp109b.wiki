@@ -32,8 +32,9 @@ Please download [網頁設計第二周.docx](https://github.com/stereomp3/wp109b
 ```
 Style 可以用在任何有文字的地方 :<h1>,<p>…
 <p style=”color:red;”>This is a red paragraph.</p>// style=”color:red”->是CSS的寫法把字變顏色/*color:red = color:#ff0000”採16進位(ff=255)越大顏色比例越多(光)*/
- 
-
+``` 
+<img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%8C%E5%91%A8/01.png" alr= "error">
+```
 <body style=”background-color:powderblue;”>  //設置背景顏色，也可以用#RGB
 
 <h1 style=”font-size:60px;”>……..</h1>  //可以使字形變得更大或更小，px=pixel

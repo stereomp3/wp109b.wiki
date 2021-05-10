@@ -17,11 +17,12 @@ CSS是一種排版語言，可以讓網頁呈現比較美的感覺。內容和�
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/01.png" alt= "error"> <br>
  
-
+<hr/>
 ## CSS Syntax(語法)
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/02.png" alt= "error"> <br>
 
+<hr/>
 ## CSS Selectors(選擇器)*
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/03.png" alt= "error"> <br>
@@ -49,6 +50,7 @@ CSS是一種排版語言，可以讓網頁呈現比較美的感覺。內容和�
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/06.png" alt= "error"> <br>
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/07.png" alt= "error"> <br>
 
+<hr/>
 ## CSS How to Add
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/08.png" alt= "error"> <br>
@@ -56,6 +58,7 @@ CSS是一種排版語言，可以讓網頁呈現比較美的感覺。內容和�
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/10.png" alt= "error"> <br>
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/11.png" alt= "error"> <br>
  
+<hr/>
 ## CSS Comments
 
 ```
@@ -63,6 +66,7 @@ CSS註解表示方式 : /*…*/ , 不能使用//在CSS
 Html註解表示方式 : <!--…-->
 ```
 
+<hr/>
 ## CSS Color
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/12.png" alt= "error"> <br>
@@ -80,6 +84,7 @@ Html註解表示方式 : <!--…-->
 a是表示透明度
 ```
 
+<hr/>
 ## CSS Background
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/15.png" alt= "error"> <br>
@@ -103,10 +108,12 @@ Background-repeat:
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/17.png" alt= "error"> <br>
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/18.png" alt= "error"> <br>
 
+<hr/>
 ## CSS Box Model
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/19.png" alt= "error"> <br>
 
+<hr/>
 ## CSS Borders
 
 b<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/20.png" alt= "error"> <br>
@@ -122,6 +129,7 @@ Width:
 甚麼類型直接一次寫(最常用)
 ```
 
+<hr/>
 ## CSS Margins
 
 ```
@@ -134,6 +142,7 @@ Margin collapse
 margin : 下左上右，也可以 margin : ..px
 ```
 
+<hr/>
 ## CSS Padding
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/24.png" alt= "error"> <br>
@@ -142,10 +151,12 @@ margin : 下左上右，也可以 margin : ..px
 Padding也可以上下左右不同大小(較少用)
 ```          
 
+<hr/>
 ## CSS Height/Width
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/25.png" alt= "error"> <br> 
 
+<hr/>
 ## CSS Outline 
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/26.png" alt= "error"> <br>
@@ -154,6 +165,7 @@ Padding也可以上下左右不同大小(較少用)
 用法和Box model 差不多
 ```
 
+<hr/>
 ## CSS Text
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/27.png" alt= "error"> <br>
@@ -173,12 +185,14 @@ Padding也可以上下左右不同大小(較少用)
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/32.png" alt= "error"> <br>
  
+<hr/>
 ## CSS Fonts
 
 ```
 自行一般都不會設，因為作業系統會有不一樣的設定
 ```
 
+<hr/>
 ## CSS Icons
 
 ```
@@ -188,6 +202,7 @@ Padding也可以上下左右不同大小(較少用)
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/33.png" alt= "error"> <br>
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/34.png" alt= "error"> <br>
 
+<hr/>
 ## CSS Links
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/35.png" alt= "error"> <br>
@@ -195,6 +210,8 @@ Padding也可以上下左右不同大小(較少用)
 ```
 : 繼承
 ```
+
+<hr/>
 ## CSS Lists
 
 ```
@@ -211,10 +228,12 @@ Padding也可以上下左右不同大小(較少用)
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/37.png" alt= "error"> <br>
  
+<hr/>
 ## CSS Table
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/38.png" alt= "error"> <br>
  
+<hr/>
 ## CSS Display
 
 ```
@@ -227,6 +246,7 @@ Padding也可以上下左右不同大小(較少用)
 
 會換行<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/41.png" alt= "error"> <br>
 
+<hr/>
 ## CSS Max-width
 
 ```
@@ -235,6 +255,7 @@ Padding也可以上下左右不同大小(較少用)
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/42.png" alt= "error"> <br>
  
+<hr/>
 ## CSS Position
 
 ```
@@ -272,10 +293,12 @@ Sticky(別人往下它不會往下)
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/48.png" alt= "error"> <br>
  
 
+<hr/>
 ## CSS Combinator
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/49.png" alt= "error"> <br>
  
+<hr/>
 ## CSS Perview
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/50.png" alt= "error"> <br>

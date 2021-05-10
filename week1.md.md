@@ -57,6 +57,8 @@
 行間<abbr title="Hypertext Markup Language">HTML</abbr>亦受支援。
 ```
 <br>
+<hr/><hr/>
+
 ```
 HTML : 章節標題共有六種層次，從 h1 到 h6，通常 h1 代表最大的第一層標題，會用最大的字型顯示，而 h6 則是最小的第六層標題，會用最小的字型顯示。
 

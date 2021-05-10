@@ -1,4 +1,4 @@
-* [總筆記整理(下方的筆記，含圖片)](https://github.com/stereomp3/wp109b/blob/main/homework/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AD%86%E8%A8%98%E7%B5%B1%E6%95%B4.docx)
+* [總筆記整理(下方筆記，含圖片)](https://github.com/stereomp3/wp109b/blob/main/homework/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AD%86%E8%A8%98%E7%B5%B1%E6%95%B4.docx)
 * [第一周](week1.md)
 * [第二周](week2.md)
 * [第三次上課  (3/12)](week3.md)

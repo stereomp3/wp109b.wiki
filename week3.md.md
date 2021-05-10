@@ -6,10 +6,16 @@ Please download [網頁設計第三次上課.docx](https://github.com/stereomp3/
 將以下HTML碼貼到你的網頁上，讓使用者知道你的授權方式
 
 <a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="創用 CC 授權條款" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br />本著作係採用<a rel="license" href="http://creativecommons.org/licenses/by/4.0/">創用 CC 姓名標示 4.0 國際 授權條款</a>授權.
+```
 
-CSS
-CSS Introduction
+# CSS
+## CSS Introduction
+
+```
 CSS是一種排版語言，可以讓網頁呈現比較美的感覺。內容和格式分開，網頁好維護。
+```
+
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/01.png" alt= "error">
  
 
 CSS Syntax(語法)
@@ -36,11 +42,11 @@ CSS How to Add
  
 
  
-CSS Comments
+## CSS Comments
 CSS註解表示方式 : /*…*/ , 不能使用//在CSS
 Html註解表示方式 : <!--…-->
 
-CSS Color
+## CSS Color
  
 顏色不只可以用文字表示，也可以用RGB表示(第2次上課有提到)
 表示背景顏色用"background-color:...", 而文字顏色用”color:…”
@@ -50,7 +56,7 @@ CSS Color
 
  
 a是表示透明度
-CSS Background
+## CSS Background
  
 Opacity 是設置透明度， div是指區塊(會換行) EX:
 <body>
@@ -69,28 +75,28 @@ Background-repeat:
 
 
 
-CSS Box Model
- CSS Borders
+## CSS Box Model
+## CSS Borders
  
 Width:
  
  
 甚麼類型直接一次寫(最常用)
-CSS Margins
+## CSS Margins
 Margin collapse
  
 margin : 下左上右，也可以 margin : ..px
-CSS Padding
+## CSS Padding
 Padding也可以上下左右不同大小(較少用)          
 
-CSS Height/Width
+## CSS Height/Width
  
 
-CSS Outline 
+## CSS Outline 
  
 用法和Box model 差不多
 
-CSS Text
+## CSS Text
  
 字體顏色和字左右對齊
 
@@ -103,19 +109,19 @@ CSS Text
 設置陰影
  
 
-CSS Fonts
+## CSS Fonts
 自行一般都不會設，因為作業系統會有不一樣的設定
 
-CSS Icons
+## CSS Icons
 
 可以先去網站找icon再用原始碼把它進去
  
  
 
-CSS Links
+## CSS Links
  
 : 繼承
-CSS Lists
+## CSS Lists
 <ul>代表unorder list(點點)
 <ol>代表order list(1.2.3….)
 <li>代表list item
@@ -125,9 +131,9 @@ CSS Lists
 可以在文字的前面加一張圖
  
 
-CSS Table
+## CSS Table
  
-CSS Display
+## CSS Display
 顯示的形式
 
   不顯示直接影藏
@@ -136,12 +142,12 @@ CSS Display
 
       會換行
 
-CSS Max-width
+## CSS Max-width
 
 到達最大寬度就不再變化，通常用在電腦網頁和手機網頁共用的網站原始碼
  
 
-CSS Position
+## CSS Position
 
 static
  
@@ -153,11 +159,11 @@ absolute
  
 Sticky(別人往下它不會往下)
  
-CSS Overflow
+## CSS Overflow
  
 
-CSS Combinator
+## CSS Combinator
  
 
-CSS Perview
-```
+## CSS Perview
+

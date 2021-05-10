@@ -6,9 +6,9 @@ Please download [網頁設計第六次上課.docx](https://github.com/stereomp3/
 [課後練習參考範例:矩陣](markdown3.md)
 
 ```
-JavaScript 基礎 + deno
+# JavaScript 基礎 + deno
 
-Javascript history
+## Javascript history
 1995最好的瀏覽器公司是netscape，微軟害怕這個然後就有了IE
 在這個時候netscape推出Javascript，但netscape後來倒了，之後由AOL接手
 但也營運不了，所以最後送給營運原始碼的組織。
@@ -19,9 +19,17 @@ Vue.js/React.js是現在流行的框架，但不適合初學著，語法會變�
 Vanilla(香草).js 原生的javascript，不用安裝，是騙人的網站  0byte
 
 
-基本語法
+## 基本語法
+
+```
 console.log(“”);  就是等於 C裡面的printf(“”);
-變數一律採用var 
+變數一律採用var
+```
+
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%85%AD%E6%AC%A1%E4%B8%8A%E8%AA%B2/01.png"
+alt= "error"> 
+
+
 console.log可以直接放變數(不加’’或””)
 在Javasript一樣可以用break, continue
 Javasript 的for可以用不一樣的格式(跟phython較像)

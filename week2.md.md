@@ -213,7 +213,7 @@ tr:nth-child(even) : 使偶數列的做裡面的事
 
 ## 13.list
 
-<img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%8C%E5%91%A8/029.png" alr= "error"> <br>
+<img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%8C%E5%91%A8/29.png" alr= "error"> <br>
 
 ```
 <ul>代表unorder list(點點)

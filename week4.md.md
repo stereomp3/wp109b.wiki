@@ -10,7 +10,8 @@ Please download [網頁設計第四次上課.docx](https://github.com/stereomp3/
 div p = (div和p中間的空格代表div以下不論幾層都可以找到，但要包在<div>和</div>中間)
 ```
 
-<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%9B%9B%E6%AC%A1%E4%B8%8A%E8%AA%B2/01.png"alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%9B%9B%E6%AC%A1%E4%B8%8A%E8%AA%B2/01.png" 
+ alt= "error"> <br>
  
 div .abc  = (在div裡找class是abc的)
 div #abc  = (在div裡找id是abc的) 

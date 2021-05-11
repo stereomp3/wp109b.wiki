@@ -1,3 +1,6 @@
+download docx note  [網頁設計第二周.docx](https://github.com/stereomp3/wp109b/tree/main/week2)
+<hr/><hr/>
+
 # JavaScript 物件與類別
 let和var的區別
 let的作用範圍只在block，而var是在整區生效。 EX:

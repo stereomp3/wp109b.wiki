@@ -17,7 +17,7 @@
 [第四次上課筆記](week4.md)    | (3/19)內容: CSS進階功能詳細介紹
 [第五次上課筆記](week5.md)    | (3/26)內容: JavaScript介紹及程式說明
 [第六次上課筆記](week8.md)    | (4/16)內容: JaveScript基礎及deno說明
-[第七次上課筆記](week9.md)    | (4/23)內容:
+[第七次上課筆記](week9.md)    | (4/23)內容: JavaScript的array和function說明和一些JSON
 [第八次上課筆記](week10.md)   | (4/30)內容:
 [第九次上課筆記](week11.md)   | (5/07)內容:
 [第十次上課筆記](week12.md)   | (5/14)內容:

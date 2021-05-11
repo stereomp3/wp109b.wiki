@@ -11,14 +11,14 @@
 我的筆記| [總筆記整理(期中所有筆記)](https://github.com/stereomp3/wp109b/wiki/NoteSortOut.md)
 我的網站| [我的網站  (目前網頁1.0版)](https://stereomp3.github.io/wp109b/week4/button.html#)
 !所有筆記都含有圖片!  |  !每個筆記最上方都有word檔可以提供下載筆記內容!
-[第一次上課筆記](week1.md)    | (2/26)內容: 第一次上課做markdown筆記和一些基礎介紹
-[第二次上課筆記](week2.md)    | (3/05)內容: HTML功能詳細介紹，CSS功能部分詳細介紹
-[第三次上課筆記](week3.md)    | (3/12)內容: !CSS功能詳細介紹!
-[第四次上課筆記](week4.md)    | (3/19)內容: CSS進階功能詳細介紹
-[第五次上課筆記](week5.md)    | (3/26)內容: JavaScript介紹及程式說明
-[第六次上課筆記](week8.md)    | (4/16)內容: JaveScript基礎及deno說明
-[第七次上課筆記](week9.md)    | (4/23)內容: JavaScript的array和function說明和一些JSON
-[第八次上課筆記](week10.md)   | (4/30)內容: JavaScript物件導向(JSON)說明
-[第九次上課筆記](week11.md)   | (5/07)內容:
-[第十次上課筆記](week12.md)   | (5/14)內容:
-[第十一次上課筆記](week13.md) | (5/21)內容:
+第一次上課筆記   | [(2/26)內容: 第一次上課做markdown筆記和一些基礎介紹](week1.md)
+第二次上課筆記   | [(3/05)內容: HTML功能詳細介紹，CSS功能部分詳細介紹](week2.md)
+第三次上課筆記   | [(3/12)內容: !CSS功能詳細介紹!](week3.md)
+第四次上課筆記   | [(3/19)內容: CSS進階功能詳細介紹](week4.md)
+第五次上課筆記   | [(3/26)內容: JavaScript介紹及程式說明](week5.md)
+第六次上課筆記   | [(4/16)內容: JaveScript基礎及deno說明](week8.md)
+第七次上課筆記   | [(4/23)內容: JavaScript的array和function說明和一些JSON](week9.md)
+第八次上課筆記   | [(4/30)內容: JavaScript物件導向(JSON)說明](week10.md)
+第九次上課筆記   | [(5/07)內容: JavaScript進階應用說明和範例演練](week11.md)
+第十次上課筆記   | [(5/14)內容:](week12.md)
+第十一次上課筆記 | [(5/21)內容:](week13.md)

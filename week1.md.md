@@ -1,3 +1,6 @@
+download docx note [網頁設計第一周.docx](https://github.com/stereomp3/wp109b/tree/main/week1) 
+<hr/><hr/>
+
 # 第一周筆記
 
 ##超連結
@@ -102,7 +105,3 @@ git push origin main : 把所有專案推到網站上 (可能要輸入那個網�
 第四步 ：git fetch
 硬重置您的分支。
 ```
-
-
-
-download docx note [網頁設計第一周.docx](https://github.com/stereomp3/wp109b/tree/main/week1) 

@@ -1,4 +1,4 @@
-Please download [網頁設計第六次上課.docx](https://github.com/stereomp3/wp109b/tree/main/week8) to see the content of homework, thanks.
+download docx note [網頁設計第六次上課.docx](https://github.com/stereomp3/wp109b/tree/main/week8)
 <hr/><hr/>
 
 [課後練習參考範例:字串](markdown2.md)

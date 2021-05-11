@@ -8,5 +8,5 @@
 教師 | [陳鍾誠](https://www.nqu.edu.tw/educsie/index.php?act=blog&code=list&ids=4)
 學校科系 | [金門大學資訊工程系](https://www.nqu.edu.tw/educsie/index.php)
 課程內容| https://gitlab.com/ccc109/w
-我的筆記| [我的筆記]（mynote/)
+我的筆記| [總筆記整理]（https://github.com/stereomp3/wp109b/wiki/NoteSortOut.md)
 我的作業| [我的作業]（myhomework/)

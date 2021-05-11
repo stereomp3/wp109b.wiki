@@ -1,4 +1,4 @@
-Please download [網頁設計第三次上課.docx](https://github.com/stereomp3/wp109b/tree/main/week3) to see the content picture of homework, thanks.
+download docx note [網頁設計第三次上課.docx](https://github.com/stereomp3/wp109b/tree/main/week3)
 <hr/><hr/>
 
 ```

@@ -2,7 +2,6 @@ download docx note [網頁設計筆記統整.docx](https://github.com/stereomp3/
 <hr/><hr/>
 
 # 第一次上課
-# 第一周筆記
 download docx note [網頁設計第一周.docx](https://github.com/stereomp3/wp109b/tree/main/week1) 
 <hr/><hr/>
 

@@ -65,7 +65,7 @@ Style 可以用在任何有文字的地方 :<h1>,<p>…
 
 <b> : 粗體    
 <img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%8C%E5%91%A8/02.png" alr= "error"> <br>
-<strong> : 強調(的字體) 
+<strong> : 強調(的字體) <br>
 <img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%8C%E5%91%A8/03.png" alr= "error"> <br>  
 <i> : 斜體   
 <img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%8C%E5%91%A8/04.png" alr= "error"> <br>
@@ -74,12 +74,12 @@ Style 可以用在任何有文字的地方 :<h1>,<p>…
 <mark> : 標記(的字體) ，如下  
 <img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%8C%E5%91%A8/06.png" alr= "error"> <br>
 <img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%8C%E5%91%A8/07.png" alr= "error"> <br>
-<del> : 加刪除線
+<del> : 加刪除線 <br>
 <img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%8C%E5%91%A8/08.png" alr= "error"> <br>
 <img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%8C%E5%91%A8/09.png" alr= "error"> <br>
    
-<small> : 變小
-<ins> : 插入字體
+<small> : 變小 <br>
+<ins> : 插入字體 <br>
 <sub> : 下標   
 <img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%BA%8C%E5%91%A8/10.png" alr= "error"> <br>
 <sup> : 上標   

@@ -216,12 +216,13 @@ Padding也可以上下左右不同大小(較少用)
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/33.png" alt= "error"> <br>
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/34.png" alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/35.png" alt= "error"> <br>
 
 <hr/>
 
 ## CSS Links
 
-<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/35.png" alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/36.png" alt= "error"> <br>
  
 ```
 : 繼承
@@ -237,19 +238,19 @@ Padding也可以上下左右不同大小(較少用)
 <li>代表list item
 ```
 
-<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/36.png" alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/37.png" alt= "error"> <br>
 
 ```
 可以在文字的前面加一張圖
 ```
 
-<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/37.png" alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/38.png" alt= "error"> <br>
  
 <hr/>
 
 ## CSS Table
 
-<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/38.png" alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/39.png" alt= "error"> <br>
  
 <hr/>
 
@@ -259,7 +260,8 @@ Padding也可以上下左右不同大小(較少用)
 顯示的形式
 ```
 
-不顯示直接影藏<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/39.png" alt= "error"> <br>
+不顯示直接影藏
+## display: none
 
 一個接一個不換行 <br>
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/40.png" alt= "error"> <br>

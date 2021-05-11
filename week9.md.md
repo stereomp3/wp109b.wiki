@@ -34,6 +34,8 @@ JavaScript的陣列用[]夸起來(C用{})，用a.length可以取得列數(2)
 而a[0].length是取得列(0)裡面的字數(3)
 ```
 
+<hr/>
+
 # FUCNTION
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%83%E6%AC%A1%E4%B8%8A%E8%AA%B2/05.png" 
@@ -79,6 +81,8 @@ JavaScript的語法很隨性，一種問題可以用10種不同的寫法，而�
 ```
 上面這個是用函數帶入參數，讓f===add函式
 ```
+
+<hr/>
 
 # 微分和積分為甚麼要放在一起??
  
@@ -160,6 +164,8 @@ map(function, array)，push是把a矩陣推到ma矩陣裡(push把最後一位增
 run其實沒做什麼，就只是把東西印出來
 ```
 
+<hr/>
+
 # 物件導向
  
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%83%E6%AC%A1%E4%B8%8A%E8%AA%B2/19.png" 
@@ -209,6 +215,8 @@ c2.area()=12.56
 就可以把變數丟到函式裡面。
 每次呼叫class裡的東西，要先宣告
 
+<hr/>
+
 ```
 ***重點!!!
 MainGame/*class名稱，可以視作一種種類(int之類的)*/  mainGame/*宣告名稱*/
@@ -217,6 +225,8 @@ MainGame mainGame = new MainGame(0);
 也可以 MainGame = class MainGame(0)//這好像是古老式寫法，不確定
 ***重點!!!
 ```
+
+<hr/>
  
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%83%E6%AC%A1%E4%B8%8A%E8%AA%B2/23.png" 
  alt= "error"> <br>

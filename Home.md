@@ -11,13 +11,13 @@
 我的筆記| [總筆記整理(期中所有筆記)](https://github.com/stereomp3/wp109b/wiki/NoteSortOut.md)
 我的網站| [我的網站  (目前網頁1.0版)](https://stereomp3.github.io/wp109b/week4/button.html#)
 [第一次上課筆記](week1.md)    | 內容: 第一次上課做markdown筆記和一些基礎介紹
-[第二次上課筆記](week2.md)    |
-[第三次上課筆記](week3.md)    |
-[第四次上課筆記](week4.md)    |
-[第五次上課筆記](week5.md)    |
-[第六次上課筆記](week8.md)    |
-[第七次上課筆記](week9.md)    |
-[第八次上課筆記](week10.md)   |
-[第九次上課筆記](week11.md)   |
-[第十次上課筆記](week12.md)   |
-[第十一次上課筆記](week13.md) |
+[第二次上課筆記](week2.md)    | 內容:
+[第三次上課筆記](week3.md)    | 內容:
+[第四次上課筆記](week4.md)    | 內容:
+[第五次上課筆記](week5.md)    | 內容:
+[第六次上課筆記](week8.md)    | 內容:
+[第七次上課筆記](week9.md)    | 內容:
+[第八次上課筆記](week10.md)   | 內容:
+[第九次上課筆記](week11.md)   | 內容:
+[第十次上課筆記](week12.md)   | 內容:
+[第十一次上課筆記](week13.md) | 內容:

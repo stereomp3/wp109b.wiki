@@ -1,7 +1,8 @@
-```
-JavaScript 物件與類別
+# JavaScript 物件與類別
 let和var的區別
 let的作用範圍只在block，而var是在整區生效。 EX:
+
+```
 function varTest() {
   var x = 1;
   {
@@ -18,7 +19,7 @@ function letTest() {
     console.log(x);  // 2
   }
   console.log(x);  // 1
- 
+```
 上面這是物件搭配for的用法，可以將陣列裡的物件印出
 
  

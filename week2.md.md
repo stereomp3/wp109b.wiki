@@ -1,4 +1,4 @@
-Please download [網頁設計第二周.docx](https://github.com/stereomp3/wp109b/tree/main/week2) to see the content picture of homework, thanks.
+download docx note  [網頁設計第二周.docx](https://github.com/stereomp3/wp109b/tree/main/week2)
 <hr/><hr/>
 
 

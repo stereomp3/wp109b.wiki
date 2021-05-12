@@ -27,3 +27,11 @@ h {
   visibility: visibe; //可以看見(有實體)
 }
 ```
+
+[易忘tag]
+
+```
+<ul>代表unorder list(點點)</ul>
+<ol>代表order list(1.2.3….)</ol>
+<li>代表list item</li>
+```

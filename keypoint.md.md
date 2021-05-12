@@ -1,6 +1,15 @@
-可以把CSS寫在外面利用下面的程式
+[CSS寫在外部程式，利用下面的程式](https://www.w3schools.com/css/css_howto.asp)
+
+```
 <head>
   <link rel="stylesheet" href="???.css">
 </head>
-如果是把JS寫在外面則用
-<script src="???.js"></script>
+```
+
+<br>
+
+[JavaScript寫在外部程式，利用下面的程式](https://www.w3schools.com/js/js_whereto.asp)
+
+```
+<script src="???.js"></script> //src是引用外部資源
+```

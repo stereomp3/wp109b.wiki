@@ -11,6 +11,7 @@
 我的筆記| [總筆記整理(期中所有筆記)](https://github.com/stereomp3/wp109b/wiki/NoteSortOut.md)
 我的網站| [我的網站  (目前網頁1.0版)](https://stereomp3.github.io/wp109b/week4/button.html#)
 !所有筆記都含有圖片!  |  !每個筆記最上方都有word檔可以提供下載筆記內容!
+重要常忘筆記整理 |
 第一次上課筆記   | [(2/26)內容: 第一次上課做markdown筆記和一些基礎介紹](week1.md)
 第二次上課筆記   | [(3/05)內容: HTML功能詳細介紹，CSS功能部分詳細介紹](week2.md)
 第三次上課筆記   | [(3/12)內容: !CSS功能詳細介紹!](week3.md)

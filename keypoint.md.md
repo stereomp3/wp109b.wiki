@@ -46,10 +46,17 @@ h {
 ```
 z-index: 2;    //可以表示圖層，預設0吧
 
-align="center" //置中對齊
-align="left"   //這靠左對齊
-align="center" //置中對齊
-align="right"  //靠右對齊
+text-align(水平對齊)
+text-align: left;    //這靠左對齊
+text-align: center;  //置中對齊
+text-align: right;   //靠右對齊
+
+text-Baseline(垂直對齊)
+text-Baseline: op;        //基準線在文字的上邊
+text-Baseline: middle;    //基準線在文字的中間
+text-Baseline: bottom;    //基準線在文字的下邊
+text-Baseline: hanging;   //懸掛基線
+text-Baseline: alphabetic;//字母基線
 ```
 
 <br>

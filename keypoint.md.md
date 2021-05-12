@@ -45,7 +45,12 @@ z-index: 2;//可以表示圖層，預設0吧
 [易忘功能]
 
 ```
-z-index: 2;//可以表示圖層，預設0吧
+z-index: 2;    //可以表示圖層，預設0吧
+
+align="center" //置中對齊
+align="left"   //這靠左對齊
+align="center" //置中對齊
+align="right"  //靠右對齊
 ```
 
 <br>

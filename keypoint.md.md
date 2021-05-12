@@ -13,3 +13,17 @@
 ```
 <script src="???.js"></script> //src是引用外部資源
 ```
+
+<br>
+
+[display寫法](https://www.w3schools.com/css/css_display_visibility.asp)
+
+```
+h {
+  display: inline;    //一個接一個不換行
+  display: block;     //可以看見(有實體)
+  display: none;      //不可以看見('沒'有實體)
+  visibility: hidden; //不可以看見(有實體)
+  visibility: visibe; //可以看見(有實體)
+}
+```

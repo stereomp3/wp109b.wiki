@@ -42,5 +42,13 @@ z-index: 2;//可以表示圖層，預設0吧
 
 <br>
 
+[易忘功能]
+
+```
+z-index: 2;//可以表示圖層，預設0吧
+```
+
+<br>
+
 重要圖片
 <img src= "https://raw.githubusercontent.com/stereomp3/wp109b/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/19.png" alt= "error">

@@ -24,11 +24,9 @@ window.innerWidth :內部寬度
 window.document.body.clientHeight指的是從window 取得document，再從document取得body，再從body取得clientHeight
 ```
 
-```
-<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/#.png" alt= "error"> <br>
-```
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/lost.png" alt= "error"> <br>
 
-早期瀏覽器需要這樣寫才可以支援不同的瀏覽器
+早期瀏覽器需要這樣寫才可以支援不同的瀏覽器 <br>
 現在的瀏覽器以上三種基本都支援
 
 ```

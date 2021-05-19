@@ -74,7 +74,7 @@ window.location.assign() : 指的是轉到另一個地方去
 
 顯示結果 <br>
  
-<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/01=7.png" alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/07.png" alt= "error"> <br>
 
 可以在開發人員工具裡的console直接連到youtobe <br>
 
@@ -90,7 +90,7 @@ port可以幫主我們在一個網址開很多頁面
 
 ## JavaScript Window History
 
-History就是瀏覽的歷史紀錄
+History就是瀏覽的歷史紀錄<br>
 可以使用在console中使用
 
 ```
@@ -100,42 +100,54 @@ history.forward() : 去到下一頁(如果沒有就會return define)
 
 ## JavaScript Window Navigator
 
-瀏覽器取得物件代表名稱
+瀏覽器取得物件代表名稱<br>
 可以直接在console打nevigator看所有物件
  
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/10.png" alt= "error"> <br>
 
-Java在瀏覽器裡面已經差不多出局了
+Java在瀏覽器裡面已經差不多出局了 <br>
 
 ## JavaScript Popup Boxes
 
- 
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/11.png" alt= "error"> <br> 
 
 alert會顯示這樣的訊息
  
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/12.png" alt= "error"> <br>
 
 confirm會顯示這樣的訊息
+
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/13.png" alt= "error"> <br>
  
 
 promt會顯示這樣的訊息
-可以接收回傳值
+
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/14.png" alt= "error"> <br>
+
+可以接收回傳值 <br> <br>
  
-上面3個如果顯示的文字要換行，和C一樣，+\n
-在console裡面加不加window都沒差
-JavaScript Timing Events(important)
- 
+上面3個如果顯示的文字要換行，和C一樣，+\n <br>
+在console裡面加不加window都沒差 <br>
+
+**# JavaScript Timing Events(important)**
+
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/15.png" alt= "error"> <br>
+
 **setTimeout(function, milliseconds) : 幾個毫秒以後，呼叫function**
 
- 
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/16.png" alt= "error"> <br>
 
 setInterval()在一些固定動作上會比setTimeout()還順暢
+
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/17.png" alt= "error"> <br>
  
 **setTimeout()要用遞迴去做，setInterval()會自己一直執行**
 
- 
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/18.png" alt= "error"> <br>
 
 ## JavaScript Cookies
-Cookie是會存在瀏覽器裡的一段字
+
+Cookie是會存在瀏覽器裡的一段字 <br>
 Cookie通常都要搭配server端，設好Cookie後，每次要傳資訊到server端時，也會傳cookie值。
 
 # Else theme
@@ -145,11 +157,17 @@ Cookie通常都要搭配server端，設好Cookie後，每次要傳資訊到serve
 這需要伺服器端，下學期會詳細說明
 
 ## JS JSON
+
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/19.png" alt= "error"> <br>
  
 這個也常用在伺服端
+
 # JavaScript HTML DOM(Document Object Model )
 
 在DOM中，所有HTML元素都定義為objects。
+
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/20.png" alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/21.png" alt= "error"> <br>
  
 
  可以對網頁做任何修改，只要開開發人員，然後作修改
@@ -163,55 +181,63 @@ document.getElementsByTagName(name), EX : body, p, h1…..
 document.getElementsByClassName(name), (.)
 ```
 
-**document.createElement(element)跟innerhtml設定差不多**
+**document.createElement(element)跟innerhtml設定差不多** <br>
 
 
 document裡面有很多屬性
 
-
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/22.png" alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/23.png" alt= "error"> <br>
    
 需要用到時再來查
 
 ## JavaScript HTML DOM Elements
 
 Document.getElementsByTagName
- 
- 
- 
 
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/24.png" alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/25.png" alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/26.png" alt= "error"> <br>
+ 
 querySelectorAll()，這個是後來的函式，它的作用比較強大
+
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/27.png" alt= "error"> <br>
 
 ```
 這邊是選定tag <p>裡面有class= intro的content
 querySelectorAll() 會取得所有的
 querySelector()    會取得第一個
 ```
- 
+
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/28.png" alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/29.png" alt= "error"> <br>
  
 現在伺服端也不太需要自己去取表單，套件做很好
 
 
 ## JavaScript HTML DOM - Changing HTML
 
-
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/30.png" alt= "error"> <br>
  
 如果對有內容的網頁做，內容會全部清空，現在少用
 
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/31.png" alt= "error"> <br>
 
  
 用getElementById改圖片
 
-
-
- 
-
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/32.png" alt= "error"> <br>
 
 ## JavaScript HTML DOM - Changing CSS
 
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/33.png" alt= "error"> <br>
  
 如果不是用querySelector，就要用陣列去指定，不過可以指定是哪個
 
 ## JavaScript HTML DOM Animation
+
+
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/34.png" alt= "error"> <br>
 
 ```
 position: relative; 這個是相對位置
@@ -219,38 +245,45 @@ position: relative; 這個是相對位置
 而position: fix; 固定位置，會在指定位置裏不動
 ```
 
- 
-
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/35.png" alt= "error"> <br>
 
 ## JavaScript HTML DOM Events
 
 onclick也可以用在元素上
+
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/36.png" alt= "error"> <br>
  
 下面是把內容寫在函式裡
 **this是指當前tag**
- 
 
-
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/37.png" alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/38.png" alt= "error"> <br>
  
 這個是顯示日期
+
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/39.png" alt= "error"> <br>
  
 事件也可以設定
 
- 
-
- 
-
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/40.png" alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/41.png" alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/42.png" alt= "error"> <br>
  
 如果沒有onmouseout的話，字變了就不會改回來了
 
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/43.png" alt= "error"> <br>
  
-
 ## JavaScript HTML DOM EventListener
+
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/44.png" alt= "error"> <br>
  
 想要觸發好幾個函數就可以用這個，這個好用!!
+
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/45.png" alt= "error"> <br>
  
 Function也可以直接寫在裡面
 
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/46.png" alt= "error"> <br>
  
 addEventListener可以觸發好幾個，會先執行
 
@@ -264,10 +297,9 @@ alert ("Hello World!");
 alert ("This function was also executed!");
 ```
 
- 
-
- 
-
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/47.png" alt= "error"> <br> 
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/48.png" alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/49.png" alt= "error"> <br>
  
 **把外部的參數包進一個函數去使用稱為closure(閉包)**
 
@@ -275,14 +307,16 @@ alert ("This function was also executed!");
 addEventListener(event, function, useCapture);
 ```
 
-useCapture預設式false
+useCapture預設式false <br>
 這個差在true的話會先讀外面(層)再讀裡面，false會先讀裡面再讀外面
 
- 
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/50.png" alt= "error"> <br>
 
 ## JavaScript HTML DOM Navigation
+
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/51.png" alt= "error"> <br>
  
-上面是DOM(Document Object Model)模型
+上面是DOM(Document Object Model)模型 <br>
 
 以下是範例
 
@@ -354,16 +388,18 @@ var myTitle =document.getElementById("demo").childNodes[0].nodeValue;
 
 第一個方法比較方便，但二，三的方法執行速度會比較快
 
- 
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/52.png" alt= "error"> <br>
+
 這種取法要很理解父子間的關係
 
-
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/53.png" alt= "error"> <br>
  
 上圖和下圖是先進去網站之後再按run的結果
- 
 
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/54.png" alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/55.png" alt= "error"> <br>
  
-**nodeName永遠都會轉成正規的大寫**
+**nodeName永遠都會轉成正規的大寫** <br>
 
 nodeValue 對tag的值是 null，對text的值是text，對屬性(id)的值是裡面的內容
 
@@ -379,42 +415,37 @@ DOCUMENT_NODE			9	The HTML document itself (the parent of <html>) DOCUMENT_TYPE_
 ```
 nodeType現在比較少用，了解一下就好
 
-
 ## JavaScript HTML DOM Elements (Nodes)
 
-Append(附加)
+Append(附加) <br>
 **新增元素**
+
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/56.png" alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/57.png" alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/58.png" alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/59.png" alt= "error"> <br>
  
-
- 
-
-
-
-
- 
-
- 
-
 **移除元素**
- 
 
- 
-
-
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/60.png" alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/61.png" alt= "error"> <br>
 
 **替換元素**
  
-
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/62.png" alt= "error"> <br>
 
 ## JavaScript HTML DOM Collections
 
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/63.png" alt= "error"> <br>
  
 getElementsByTagName所取得的值看起來很像陣列但其實不是
 
- 
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/64.png" alt= "error"> <br>
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/65.png" alt= "error"> <br>
 
- 
 利用迴圈和style讓3個都變紅色
+
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/66.png" alt= "error"> <br>
  
 An HTMLCollection is NOT an array!
 不能用for(var x in a )…之類的，但可以用a[i]; i++;
@@ -423,7 +454,7 @@ An HTMLCollection is NOT an array!
 
 所有的瀏覽器都會傳回nodeList object for childNode 
 
- 
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/67.png" alt= "error"> <br>
 
 這個跟上面的collection很像，都可以判斷length也可以改style
 

@@ -36,6 +36,7 @@ window.moveTo() : 切到某個視窗
 window.resizeTo() : 視窗重新設定大小
 ```
 
+<hr><hr>
 
 ## JavaScript Window Screen
 
@@ -51,6 +52,7 @@ screen.avaiwidth : 屬性返回訪問者屏幕的寬度（以像素為單位）�
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/04.png" alt= "error"> <br>
  
+<hr><hr>
 
 ## JavaScript Window Location
 
@@ -95,6 +97,8 @@ History就是瀏覽的歷史紀錄<br>
 history.back() : 返回上一頁
 history.forward() : 去到下一頁(如果沒有就會return define)
 ```
+
+<hr><hr>
 
 ## JavaScript Window Navigator
 
@@ -143,10 +147,15 @@ setInterval()在一些固定動作上會比setTimeout()還順暢
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/18.png" alt= "error"> <br>
 
+<hr><hr>
+
 ## JavaScript Cookies
 
 Cookie是會存在瀏覽器裡的一段字 <br>
 Cookie通常都要搭配server端，設好Cookie後，每次要傳資訊到server端時，也會傳cookie值。
+
+
+<hr><hr>
 
 # Else theme
 
@@ -154,11 +163,15 @@ Cookie通常都要搭配server端，設好Cookie後，每次要傳資訊到serve
 
 這需要伺服器端，下學期會詳細說明
 
+<hr><hr>
+
 ## JS JSON
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/19.png" alt= "error"> <br>
  
 這個也常用在伺服端
+
+<hr><hr>
 
 # JavaScript HTML DOM(Document Object Model )
 
@@ -170,6 +183,7 @@ Cookie通常都要搭配server端，設好Cookie後，每次要傳資訊到serve
 
  可以對網頁做任何修改，只要開開發人員，然後作修改
 
+<hr><hr>
 
 ## JavaScript HTML DOM Document
 
@@ -188,6 +202,8 @@ document裡面有很多屬性
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/23.png" alt= "error"> <br>
    
 需要用到時再來查
+
+<hr><hr>
 
 ## JavaScript HTML DOM Elements
 
@@ -212,6 +228,7 @@ querySelector()    會取得第一個
  
 現在伺服端也不太需要自己去取表單，套件做很好
 
+<hr><hr>
 
 ## JavaScript HTML DOM - Changing HTML
 
@@ -226,11 +243,15 @@ querySelector()    會取得第一個
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/32.png" alt= "error"> <br>
 
+<hr><hr>
+
 ## JavaScript HTML DOM - Changing CSS
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/33.png" alt= "error"> <br>
  
 如果不是用querySelector，就要用陣列去指定，不過可以指定是哪個
+
+<hr><hr>
 
 ## JavaScript HTML DOM Animation
 
@@ -244,6 +265,8 @@ position: relative; 這個是相對位置
 ```
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/35.png" alt= "error"> <br>
+
+<hr><hr>
 
 ## JavaScript HTML DOM Events
 
@@ -271,6 +294,8 @@ onclick也可以用在元素上
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/43.png" alt= "error"> <br>
  
+<hr><hr>
+
 ## JavaScript HTML DOM EventListener
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/44.png" alt= "error"> <br>
@@ -309,6 +334,8 @@ useCapture預設式false <br>
 這個差在true的話會先讀外面(層)再讀裡面，false會先讀裡面再讀外面
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/50.png" alt= "error"> <br>
+
+<hr><hr>
 
 ## JavaScript HTML DOM Navigation
 
@@ -413,6 +440,8 @@ DOCUMENT_NODE			9	The HTML document itself (the parent of <html>) DOCUMENT_TYPE_
 ```
 nodeType現在比較少用，了解一下就好
 
+<hr><hr>
+
 ## JavaScript HTML DOM Elements (Nodes)
 
 Append(附加) <br>
@@ -447,6 +476,8 @@ getElementsByTagName所取得的值看起來很像陣列但其實不是
  
 An HTMLCollection is NOT an array!
 不能用for(var x in a )…之類的，但可以用a[i]; i++;
+
+<hr><hr>
 
 ## JavaScript HTML DOM Node Lists
 

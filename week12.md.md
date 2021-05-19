@@ -10,15 +10,22 @@
 window.document.getElementById("header");
 ```
 
-<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/01.png" alt= "error">
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/01.png" alt= "error"> <br>
 
 ```
 windows size
 window.innerHeight : 內部高度
 window.innerWidth :內部寬度
+```
 
- 
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/02.png" alt= "error"> <br>
+
+```
 window.document.body.clientHeight指的是從window 取得document，再從document取得body，再從body取得clientHeight
+```
+
+```
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/#.png" alt= "error"> <br>
 ```
 
 早期瀏覽器需要這樣寫才可以支援不同的瀏覽器
@@ -38,9 +45,13 @@ window.resizeTo() : 視窗重新設定大小
 screen.width : 屬性返回訪問者屏幕的寬度（以像素為單位）。
 screen.avaiwidth : 屬性返回訪問者屏幕的寬度（以像素為單位），減去Windows任務欄之類的界面功能。
 ```
+
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/03.png" alt= "error"> <br>
  
 
-下面是顯示螢幕寬度的範例
+下面是顯示螢幕寬度的範例 <br>
+
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/04.png" alt= "error"> <br>
  
 
 ## JavaScript Window Location
@@ -49,6 +60,8 @@ screen.avaiwidth : 屬性返回訪問者屏幕的寬度（以像素為單位）�
 
 以下用https://www.w3schools.com/js/js_window_location.asp做範例
  
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/05.png" alt= "error"> <br>
+
 ```
 window.location.href : 指的是https://www.w3schools.com/js/js_window_location.asp
 window.location.hostname : 指的是 www.w3schools.com
@@ -57,19 +70,21 @@ window.location.protocol : 指的是 https:
 window.location.assign() : 指的是轉到另一個地方去
 ```
 
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/06.png" alt= "error"> <br>
+
+顯示結果 <br>
  
-顯示結果
- 
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/01=7.png" alt= "error"> <br>
 
-可以在開發人員工具裡的console直接連到youtobe
- 
+可以在開發人員工具裡的console直接連到youtobe <br>
 
-
-
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/08.png" alt= "error"> <br>
 
 
 **port name預設是80(加網址後面)**
-EX:
+EX: <br>
+
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/09.png" alt= "error"> <br>
  
 port可以幫主我們在一個網址開很多頁面
 
@@ -77,14 +92,18 @@ port可以幫主我們在一個網址開很多頁面
 
 History就是瀏覽的歷史紀錄
 可以使用在console中使用
+
+```
 history.back() : 返回上一頁
 history.forward() : 去到下一頁(如果沒有就會return define)
+```
 
 ## JavaScript Window Navigator
 
 瀏覽器取得物件代表名稱
 可以直接在console打nevigator看所有物件
  
+<img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/10.png" alt= "error"> <br>
 
 Java在瀏覽器裡面已經差不多出局了
 

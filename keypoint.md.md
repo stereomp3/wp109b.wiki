@@ -44,6 +44,7 @@ h {
 
 [易忘功能]
 
+[CSS button](https://www.w3schools.com/css/css3_buttons.asp)
 ```
 z-index: 2;    //可以表示圖層，預設0吧
 

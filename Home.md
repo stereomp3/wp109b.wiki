@@ -22,5 +22,5 @@
 第八次上課筆記   | [(4/30)內容: JavaScript物件導向(JSON)說明](week10.md)
 第九次上課筆記   | [(5/07)內容: JavaScript進階應用說明和範例演練](week11.md)
 第十次上課筆記   | **[(5/14)內容: JavaScript BOM & DOM 介紹](week12.md)**
-第十一次上課筆記 | [(5/21)內容:](week13.md)
+第十一次上課筆記 | **[(5/21)內容: DOM, module, storage, canvas介紹](week13.md)**
 第十二次上課筆記 | [(5/28)內容:](week14.md)

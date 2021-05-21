@@ -6,7 +6,7 @@ download docx note  [網頁設計第二周.docx](https://github.com/stereomp3/wp
 <a href="#9CSS 版面設計">9.CSS 版面設計</a>,<a href="10link">10.link</a>,
 <a href="11image">11.image</a>,<a href="#12table">12.table</a>,
 <a href="#13list">13.list</a>,
-<a href="#14block & inline">14.block & inline</a>
+<a href="#14block--inline">14.block & inline</a>
 <a href="#15form">15.form</a>
 
 # HTML

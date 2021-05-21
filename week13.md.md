@@ -1,7 +1,7 @@
 # [HOME](https://github.com/stereomp3/wp109b/wiki) <br>
 download docx note  [網頁設計第十一次上課.docx](https://github.com/stereomp3/wp109b/tree/main/week13)
 <hr/>
-<a href="#BOM">BOM</a>,<a href="#MODULE">MODULE</a>,<a href="#STORAGE">STORAGE</a>,<a href="# CANVAS">CANVAS</a>
+<a href="#BOM">BOM</a>,<a href="#MODULE">MODULE</a>,<a href="#STORAGE">STORAGE</a>,<a href="#CANVAS">CANVAS</a>
 <hr/>
 
 

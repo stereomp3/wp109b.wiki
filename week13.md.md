@@ -32,7 +32,7 @@ e2c2是上面e2c的強化版，跟5/7號裡面的translator.html類似，利用�
 Deno.args.slice(0)把下面輸入的字逐字翻譯(從第1個)
 
 
-<hr/><hr/>
+<hr/>
 
 # BOM
 ## hash
@@ -45,6 +45,9 @@ hash是指在網址後面加#...的東西
 **(#後面輸入id)**
 
 其他的BOM在5/14就說得差不多了 <br>
+
+
+<hr/>
 
 # MODULE
 
@@ -77,6 +80,8 @@ deno install --allow-net --allow-read -f https://deno.land/std@0.97.0/http/file_
 我的找不到位置QQ
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E4%B8%80%E6%AC%A1%E4%B8%8A%E8%AA%B2/06.png" alt= "error"> <br>
  
+<hr/>
+
 # STORAGE
 
 ```
@@ -106,6 +111,8 @@ deno install --allow-net --allow-read -f https://deno.land/std@0.97.0/http/file_
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E4%B8%80%E6%AC%A1%E4%B8%8A%E8%AA%B2/11.png" alt= "error"> <br>
  
+<hr/>
+
 # CANVAS
 ## basic
 
@@ -211,6 +218,8 @@ document.getElementById(‘myCanvas’).toDataURL()
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E4%B8%80%E6%AC%A1%E4%B8%8A%E8%AA%B2/27.png" alt= "error"> <br>
  
 而且超長 <br>
+
+<hr/>
 
 
 如果要遊戲模板可以用下面的 <br>

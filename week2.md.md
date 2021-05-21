@@ -1,9 +1,13 @@
 # [HOME](https://github.com/stereomp3/wp109b/wiki) <br>
 download docx note  [網頁設計第二周.docx](https://github.com/stereomp3/wp109b/tree/main/week2)
 <hr/>
-<a href="#1element-">1.element </a>,<a href="#2attribute-">2.attribute </a>
-<hr/>
-
+<a href="#1element-">1.element </a>,<a href="#2attribute-">2.attribute </a>,<a href="#3paragraphs">3.paragraphs</a>,<a href="#4style">4.style</a>,<a href="#5formatting">5.formatting</a>,<a href="#6quotation">6.quotation</a>,
+<a href="#7comments ">7.comments </a>,<a href="#8colors">8.colors</a>,
+<a href="#9CSS 版面設計">9.CSS 版面設計</a>,<a href="10link">10.link</a>,
+<a href="11image">11.image</a>,<a href="#12table">12.table</a>,
+<a href="#13list">13.list</a>,
+<a href="#14block & inline">14.block & inline</a>
+<a href="15form">15.form</a>
 
 # HTML
 ## 1.element :

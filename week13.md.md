@@ -31,6 +31,9 @@ e2c2是上面e2c的強化版，跟5/7號裡面的translator.html類似，利用�
  
 Deno.args.slice(0)把下面輸入的字逐字翻譯(從第1個)
 
+
+<hr/><hr/>
+
 # BOM
 ## hash
 

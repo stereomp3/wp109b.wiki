@@ -238,7 +238,7 @@ querySelector()    會取得第一個
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/30.png" alt= "error"> <br>
  
-如果對有內容的網頁做，內容會全部清空，現在少用
+上圖如果對有內容的網頁做，內容會全部清空，現在少用
 
 <img src= "https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E6%AC%A1%E4%B8%8A%E8%AA%B2/31.png" alt= "error"> <br>
 

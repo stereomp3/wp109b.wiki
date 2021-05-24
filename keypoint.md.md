@@ -35,9 +35,9 @@ h {
 [易忘tag]
 
 ```
-<ul>代表unorder list(點點)</ul>
-<ol>代表order list(1.2.3….)</ol>
-<li>代表list item</li>
+<ul>代表unorder list (分行)</ul>
+<ol>代表order list (1.2.3….)</ol>
+<li>代表list item (點點)</li>
 ```
 
 <br>

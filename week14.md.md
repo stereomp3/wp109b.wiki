@@ -5,9 +5,10 @@
 # APP
 
 ## Site
-01-	dropdown
+01-dropdown
 下拉式功能表，使用前面的功能顯示(display: none+hover後改變成block)
-02-	modularize
+
+02-modularize
 模組化: 把CSS獨立出來再用
 <link rel="stylesheet" href="???.css"/>做使用
 03-	topbar

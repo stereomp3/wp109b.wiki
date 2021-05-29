@@ -83,6 +83,9 @@ http://domain/#admin的location.hash=”#admin”
 11.fetch
 這個用到伺服端先不講
 
+
+<hr><hr>
+
 # 補充
 
 ## canvas-sketchpad

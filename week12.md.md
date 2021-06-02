@@ -1,7 +1,7 @@
 # [HOME](https://github.com/stereomp3/wp109b/wiki) <br>
 download docx note [網頁設計第三次上課.docx](https://github.com/stereomp3/wp109b/tree/main/week12)
 <hr/>
-<a href="#javascript-html-dom---changing-html">改變圖片</a> <a href#javascript-html-dom-elements>querySelector</a>
+<a href="#javascript-html-dom---changing-html">改變圖片</a> <a href="#javascript-html-dom-elements">querySelector</a>
 <hr/>
 
 # The Browser Object Model (BOM)

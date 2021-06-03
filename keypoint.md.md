@@ -3,7 +3,7 @@
 書籤: <a href="https://github.com/stereomp3/wp109b/wiki/week12.md#javascript-html-dom---changing-html">改變圖片,</a> 
 <a href="https://github.com/stereomp3/wp109b/wiki/week12.md#javascript-html-dom-elements">querySelector,</a> 
 <a href="https://github.com/stereomp3/wp109b/wiki/week12.md#javascript-timing-eventsimportant">Clock,</a>
-<a href="#javascript-html-dom-eventlistener">新增事件,</a>
+<a href="https://github.com/stereomp3/wp109b/wiki/week12.md#javascript-html-dom-eventlistener">新增事件,</a>
 <hr>
 [CSS寫在外部程式，利用下面的程式](https://www.w3schools.com/css/css_howto.asp)
 

@@ -43,6 +43,10 @@ h {
 <ul>代表unorder list (分行)</ul>
 <ol>代表order list (1.2.3….)</ol>
 <li>代表list item (點點)</li>
+
+<tr>代表列</tr>
+<th>代表列裡面的一行，就是一格，粗體字，向中對齊</th>
+<td>代表列裡面的一行，就是一格，一般字，向左對齊</td>
 ```
 
 <br>

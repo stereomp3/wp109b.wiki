@@ -114,10 +114,56 @@ A : https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code
 把event.keycod(用數字決定按鍵)改成event.code(用Key?決定按鍵)
 ```
 
-Q : 如何控制window.requestAnimationFrame(loop, canvas);的速度?? <br>
+# Q : 如何控制window.requestAnimationFrame(loop, canvas);的速度?? <br>
 
 ```
 A : 設callback變數
+EX :function startAnimating(fps) {
+  fpsInterval = 1000 / fps;
+  preTimestamp =  Date.now();
+  startTime = preTimestamp;
+}
+
+function MainGame(){
+    startAnimating(12);//設置fps
+    if(init == 1) return;
+    SubImg = document.getElementById("SubPicture");
+    Img = document.getElementById("picture");
+    backImg = document.getElementById("background");
+    MonsterImg = document.getElementById("monster");
+    canvas = document.getElementById("MyCanvas");
+    ctx = canvas.getContext("2d");
+
+    document.addEventListener("keydown", function(event) {//這裡的evt是接收玩家的鍵盤事件
+      keystate[event.code] = true//鍵盤按下
+    }, true);
+    document.addEventListener("keyup", function(event) {
+      keystate[event.code] = false;//放開取消事件，避免短期按太多按件
+    }, true);
+
+    var loop = function(){ 
+      timestamp =  Date.now();//調整速率
+      progress = timestamp - preTimestamp;
+      
+      if (progress > fpsInterval)
+      {
+        startAnimating(12);
+        if(GameStart==1)
+        {
+          upgrade();
+          draw();
+        }
+        else
+        {
+          backImg.src = "picture/material/end/0.png";
+          ctx.drawImage(backImg, 0, 0, canvas.width, canvas.height);
+          ctx.drawImage(Img, x, y, 60, 100);
+        }
+      }
+      window.requestAnimationFrame(loop, canvas);
+    }
+    window.requestAnimationFrame(loop, canvas);
+}
 ```
 
 

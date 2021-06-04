@@ -8,6 +8,10 @@ A : 可以，使用5/28教的hash
 
 Q : 剛剛說的伺服器別人可以看到嗎? 所以可以存內容嗎? <br>
 
+```
+A : 
+```
+
 Q : requestAnimationFrame(call back) <br>
 
 ```
@@ -28,6 +32,10 @@ A : mouse event，callback函數
 
 Q : pingpong裡面球的 ? 和 :是什麼意思 <br>
 
+```
+A : 
+```
+
 Q : 
 ```
 function getMousePos(canvas, evt) {
@@ -40,6 +48,10 @@ function getMousePos(canvas, evt) {
 ```
 裡面的evt到底是幹嘛的?x, y為什麼沒有變數類型? <br>
 
+```
+A : 
+```
+
 * 5/28
 Q : $代表甚麼 <br>
 
@@ -49,20 +61,50 @@ A : 可以代表任何一個東西，可以是變數，可以是函式，這裡�
 
 Q : append()//動態和一般的差在哪 <br>
 
+```
+A : 
+```
+
 * 6/04
 Q : ${i}是什麼意思?(App - blog) <br>
+
+```
+A : 
+```
+
 Q : App - blog裡面的funtion show parseInt(match[1])是把match[1]轉為整數，功能式甚麼?，後面為甚麼還要加一個parse? <br>
+
+```
+A : 
+```
+
 Q : 裡面的router後面的函數為甚麼不用加()? <br>
+
+```
+A : 
+```
+
 Q : window.onhashchange的funtion裡for的regexp <br>
+
+```
+A : 
+```
+
 Q : section的功能和div的功能 <br>
+
+```
+A : 
+```
+
 
 * problem:
 
-Q : <br>
+```
+A : <br>
 lang 是代表預設語言 <br>
 charset="utf-8" , 沒寫的話有些瀏覽器會以為是別種編碼，例如 ISO8859-1，於是就會顯示錯誤，變成亂碼！ <br>
 iframe 是網頁裡的一個嵌入視窗，可以嵌入顯示另一頁的內容。 <br>
-
+```
 
 
 Q : keycode好像被淘汰了，有甚麼可以取代的?? <br>
@@ -111,4 +153,13 @@ A : window.requestAnimationFrame()他會把裡面的值傳回一個參數，所�
 ```
 
 Q : ?是指什麼意思(App - blog)(canvus - pinpong)? <br>
+
+```
+A : 
+```
+
 Q : 我的伺服器為甚麼連不到? <br>
+
+```
+A : 
+```

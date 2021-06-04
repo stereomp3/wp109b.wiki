@@ -1,6 +1,6 @@
 # 5/21
 
-**Q : 可以用書籤做案按鈕變換內容嗎? <br>**
+Q : 可以用書籤做案按鈕變換內容嗎? <br>
 
 ```
 A : 可以，使用5/28教的hash
@@ -114,7 +114,7 @@ A : https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code
 把event.keycod(用數字決定按鍵)改成event.code(用Key?決定按鍵)
 ```
 
-** Q : 如何控制window.requestAnimationFrame(loop, canvas);的速度 ** 
+**Q : 如何控制window.requestAnimationFrame(loop, canvas);的速度??** <br>
 
 ```
 A : 設callback變數

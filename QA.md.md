@@ -146,7 +146,7 @@ A : 箭頭基本上是函式的縮寫
 EX : f1 = function(n){retrun n+3} 可以用箭頭寫成 f2 = (n) = >n+3
 ```
 
-Q : https://developer.mozilla.org/zh-TW/docs/Web/API/window/requestAnimationFrame裡面函式的timeStep為甚麼不用宣告? <br>
+Q : https://developer.mozilla.org/zh-TW/docs/Web/API/window/requestAnimationFrame 裡面函式的timeStep為甚麼不用宣告? <br>
 
 ```
 A : window.requestAnimationFrame()他會把裡面的值傳回一個參數，所以會帶入timeStep

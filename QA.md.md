@@ -114,7 +114,7 @@ A : https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code
 把event.keycod(用數字決定按鍵)改成event.code(用Key?決定按鍵)
 ```
 
-** Q : 如何控制window.requestAnimationFrame(loop, canvas);的速度?? ** <br>
+** Q : 如何控制window.requestAnimationFrame(loop, canvas);的速度?? ** 
 
 ```
 A : 設callback變數

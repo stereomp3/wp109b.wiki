@@ -5,6 +5,8 @@
 <a href="https://github.com/stereomp3/wp109b/wiki/week12.md#javascript-timing-eventsimportant">Clock,</a>
 <a href="https://github.com/stereomp3/wp109b/wiki/week12.md#javascript-html-dom-eventlistener">新增事件,</a>
 <a href="https://github.com/stereomp3/wp109b/wiki/week2.md#5formatting%E6%A0%BC%E5%BC%8F%E5%8C%96">對文字進行修改,</a>
+<a href="https://github.com/stereomp3/wp109b/wiki/week12.md#javascript-html-dom-navigation">節點和樹狀關係,</a>
+
 
 <hr>
 [CSS寫在外部程式，利用下面的程式](https://www.w3schools.com/css/css_howto.asp)

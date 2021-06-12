@@ -21,7 +21,8 @@ download docx note  [網頁設計第十四次上課.docx](https://github.com/ste
 前面的@media是專門給手機，平板，有螢幕用的。
 也有@printer不過很少用
 ## RWD Viewport
- 
+
+<img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E5%9B%9B%E6%AC%A1%E4%B8%8A%E8%AA%B2/01.png" alt="error"> <br>
 
 ```
 width=device-widh //代表this的寬度變成裝置寬度

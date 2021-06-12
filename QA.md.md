@@ -200,6 +200,7 @@ Set-ExecutionPolicy RemoteSigned
 ```
 A : 正規表達式以/做開頭/作結尾，通常搭配match()作使用，以下例子順便講功能:
 EX(拿老師補充講解作例子)(開發人員工具) :
+
 > var re1 = / [0-9]+/g  // g 代表全域(全部)比對， [0-9]+ 代表有0~9，出現(1次以上)就顯示他
 undefined
 
@@ -216,7 +217,7 @@ undefined
 undefined
 
 > s2
-< "51 ccc hello 77 snoopy"
+"51 ccc hello 77 snoopy"
 
 >s2.match(re1)
 (2)["51","77")

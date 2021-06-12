@@ -1,5 +1,6 @@
 # [HOME](https://github.com/stereomp3/wp109b/wiki) <br>
-
+download docx note  [網頁設計第十四次上課.docx](https://github.com/stereomp3/wp109b/tree/main/week16)
+<hr><hr>
 
 # CSS Responsive
 ## RWD(Responsive web desinged) intro

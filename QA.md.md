@@ -195,7 +195,7 @@ Set-ExecutionPolicy RemoteSigned
 再次打live-server
 ```
 
-Q : 正規表達式詳情
+## 正規表達式詳情
 
 ```
 A : 正規表達式以/做開頭/作結尾，通常搭配match()作使用，以下例子順便講功能:

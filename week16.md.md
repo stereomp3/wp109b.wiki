@@ -3,8 +3,8 @@ download docx note  [網頁設計第十四次上課.docx](https://github.com/ste
 <hr><hr>
 
 # CSS Responsive
-## RWD(Responsive web desinged) intro
-這個是響應式的網站設計，根據不同裝置做出不同顯示方式
+## RWD(Responsive web desinged) intro <br>
+這個是響應式的網站設計，根據不同裝置做出不同顯示方式 <br>
 主要是用下面的方式:
 
 ```
@@ -18,7 +18,7 @@ download docx note  [網頁設計第十四次上課.docx](https://github.com/ste
 //響應式的變化寫在裡面
 }
 ```
-前面的@media是專門給手機，平板，有螢幕用的。
+前面的@media是專門給手機，平板，有螢幕用的。 <br>
 也有@printer不過很少用
 ## RWD Viewport
 
@@ -29,13 +29,13 @@ width=device-widh //代表this的寬度變成裝置寬度
 initial-scale=1.0  //代表初始設定為100%
 ```
 
-## RWD Grid(網格) View
+## RWD Grid(網格) View <br>
 
 把網頁用網格分開，好做排版
  
 <img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E5%9B%9B%E6%AC%A1%E4%B8%8A%E8%AA%B2/02.png" alt="error"> <br>
 
-## RWD Imges
+## RWD Imges <br>
 
 利用下面的控制選項，可以讓圖片(或選項)自動調整大小
 
@@ -48,7 +48,7 @@ img {
 
 再配合前面的@media，就可以讓網頁觀賞性大提升
 
-## RWD Videos
+## RWD Videos <br>
  
 <img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E5%9B%9B%E6%AC%A1%E4%B8%8A%E8%AA%B2/03.png" alt="error"> <br>
 
@@ -72,13 +72,15 @@ Your browser does not support the audio element. //不支援時顯示
 </audio>
 ```
 
-## RWD Frameworks, Templates
+## RWD Frameworks, Templates <br>
 
 這兩個基本上算是在介紹套件，網路上的RWD通常都設計得還不錯，但要用需要標明出處喔!!
 
+<hr>
+
 # CSS Grid
 
-## Grid intro
+## Grid intro <br>
 
 Grid layout是比較新的寫法，通常搭配div來做使用
 
@@ -92,7 +94,7 @@ Grid layout是比較新的寫法，通常搭配div來做使用
 
 <img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E5%9B%9B%E6%AC%A1%E4%B8%8A%E8%AA%B2/06.png" alt="error"> <br>
  
-## Grid Container
+## Grid Container <br>
 
 可以設置容器物件間格
 
@@ -115,7 +117,7 @@ align-content: space-around;  //上下正常，中間空很大
 ```
 
 
-## Grid Item
+## Grid Item <br>
 
 可以指定物體位置
  
@@ -147,10 +149,13 @@ grid-column: 2 / span 2  //從2開始，在後兩格
 
 <img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E5%9B%9B%E6%AC%A1%E4%B8%8A%E8%AA%B2/16.png" alt="error"> <br>
  
-# CSS SASS
 
-如果要寫大網站，或是很複雜的CSS，可以用這個套件，比較好維護，可以宣告變數。
-這個必須要經過編譯，才可以轉成CSS。
+<hr> 
+
+# CSS SASS <br>
+
+如果要寫大網站，或是很複雜的CSS，可以用這個套件，比較好維護，可以宣告變數。 <br>
+這個必須要經過編譯，才可以轉成CSS。 <br>
 
 [SASS編譯]( https://sass-lang.com/install)
 
@@ -168,9 +173,12 @@ brew install sass/sass/sass //make電腦安裝
 sass source/stylesheets/index.scss build/stylesheets/index.css
 ```
 
-可以寫.sass版本的code和.scss的code。
+可以寫.sass版本的code和.scss的code。 <br>
 
 sass不寫{}或;之類的符號，而scss需要，感覺scss可讀性較高
+
+
+<hr>
 
 # APP
 
@@ -186,7 +194,7 @@ Init()其實我不太了QQ，不過好像沒他就沒法執行
 
 ## pos-report
 
-如果要使用localStorage，這個是很好的參考!
+如果要使用localStorage，這個是很好的參考! <br>
 這部分..恩，我只能說這部份程式碼很大，我稍微整理:
 
 ```

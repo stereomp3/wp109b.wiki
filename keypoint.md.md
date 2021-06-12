@@ -79,5 +79,28 @@ text-Baseline: alphabetic;//字母基線
 
 <br>
 
+[重要功能]
+```
+.grid-container > div{
+     //把class全放到div裡面
+}
+
+@media only screen and (max-width: 600px){
+    //視窗改變到width: 600px發生函式裡的變化
+}
+
+tr:nth-child(even){
+    //套用到tr[單數]
+}
+tr:nth-child(odd){
+    //套用到tr[雙數]
+}
+
+.column div h2{
+    //套用到class="column"的div裡面的h2
+}
+```
+<br>
+
 重要圖片
 <img src= "https://raw.githubusercontent.com/stereomp3/wp109b/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/19.png" alt= "error">

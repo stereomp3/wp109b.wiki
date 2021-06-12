@@ -63,40 +63,40 @@ A : 可以代表任何一個東西，可以是變數，可以是函式，這裡�
 Q : append()//動態和一般的差在哪 <br>
 
 ```
-A : 
+A : 這個是可以不把<canvas>或是其他的物件寫在html裡面，直接利用JS去觸發。效能高一些
 ```
 
 # 6/04
-Q : ${i}是什麼意思?(App - blog) <br>
-
-```
-A : 
-```
-
-Q : App - blog裡面的funtion show parseInt(match[1])是把match[1]轉為整數，功能式甚麼?，後面為甚麼還要加一個parse? <br>
-
-```
-A : 
-```
 
 Q : 裡面的router後面的函數為甚麼不用加()? <br>
 
 ```
-A : 
+A : 因為他只是對應的格式，要對應後面的 for (let [regexp, f] of routeMap)真正觸發函式的是在後面，下面會解說
 ```
 
 Q : window.onhashchange的funtion裡for的regexp <br>
 
 ```
-A : 
+A : 函式長這樣
+window.onhashchange = function () {
+  var hash = window.location.hash.trim().substring(1)//把hash標籤的空白去掉再從第2個字開始取
+  for (let [regexp, f] of routeMap) { //比對標籤，如果一樣就觸發那個函式
+    //這裡的routeMap格式就跟[regexp, f] 一樣，前面是放正規表達式
+    var m = hash.match(regexp) //match是專門用來和正規表達式作搭配的，後面會介紹正規表達式
+    if (m) {
+      f(m, hash)//處發函式
+      break
+    }
+  }
+}
 ```
 
 Q : section的功能和div的功能 <br>
 
 ```
-A : 
+A : div可以表達所有那些section
 ```
-
+https://www.w3schools.com/html/html_layout.asp
 
 # problem:
 

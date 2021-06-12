@@ -98,9 +98,13 @@ transform=”rotate(順時針選轉角度, 上移距離, 左移距離)”//tranf
 
 ## 下面是正規表達式說明
 
+[更詳細的正規表達式](https://github.com/stereomp3/wp109b/wiki/QA.md#%E6%AD%A3%E8%A6%8F%E8%A1%A8%E9%81%94%E5%BC%8F%E8%A9%B3%E6%83%85)
+
 ```
 /代表正規表達式，下面的+代表出現1次以上
 match()通常都是搭配正規表達式(regex)
 ```
 
 <img src="https://github.com/stereomp3/wp109b/blob/main/homework/picture/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AC%AC%E5%8D%81%E4%B8%89%E6%AC%A1%E4%B8%8A%E8%AA%B2/10.png" alt="error">
+
+

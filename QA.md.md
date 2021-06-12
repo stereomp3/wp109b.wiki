@@ -27,7 +27,14 @@ A : mouse event，callback函數
 Q : pingpong裡面球的 ? 和 :是什麼意思 <br>
 
 ```
-A : 
+A : 就是if...else...(?...:...)的意思
+EX : 
+var x = 3, y = 5
+function max(a, b){
+    return a>b ? a : b
+}
+
+console.log(x, y)//這個會印出5，因為a>b才會印出a
 ```
 
 Q : 

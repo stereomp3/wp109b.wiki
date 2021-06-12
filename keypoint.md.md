@@ -6,6 +6,7 @@
 <a href="https://github.com/stereomp3/wp109b/wiki/week12.md#javascript-html-dom-eventlistener">新增事件,</a>
 <a href="https://github.com/stereomp3/wp109b/wiki/week2.md#5formatting%E6%A0%BC%E5%BC%8F%E5%8C%96">對文字進行修改,</a>
 <a href="https://github.com/stereomp3/wp109b/wiki/week12.md#javascript-html-dom-navigation">節點和樹狀關係,</a>
+<a href="https://github.com/stereomp3/wp109b/wiki/QA.md#%E6%AD%A3%E8%A6%8F%E8%A1%A8%E9%81%94%E5%BC%8F%E8%A9%B3%E6%83%85">正規表達式,</a>
 
 <br> **alt+shift+f**可以自動縮排
 <hr>

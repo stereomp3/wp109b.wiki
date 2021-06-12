@@ -6,12 +6,6 @@ Q : 可以用書籤做案按鈕變換內容嗎? <br>
 A : 可以，使用5/28教的hash
 ```
 
-Q : 剛剛說的伺服器別人可以看到嗎? 所以可以存內容嗎? <br>
-
-```
-A : 
-```
-
 Q : requestAnimationFrame(call back) <br>
 
 ```

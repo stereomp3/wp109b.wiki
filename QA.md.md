@@ -84,7 +84,7 @@ window.onhashchange = function () {
     //這裡的routeMap格式就跟[regexp, f] 一樣，前面是放正規表達式
     var m = hash.match(regexp) //match是專門用來和正規表達式作搭配的，後面會介紹正規表達式
     if (m) {
-      f(m, hash)//處發函式
+      f(m, hash)//處發函式m/*hash.match(regexp)*/
       break
     }
   }
@@ -94,7 +94,9 @@ window.onhashchange = function () {
 Q : section的功能和div的功能 <br>
 
 ```
-A : div可以表達所有那些section
+A : div可以表達所有那些section，aside，article，footer，nav，header...
+不使用div就只是讓爬文的人比較難找文章內容，整體來說沒什麼差。
+不過當初設計這些的目的就是讓爬蟲和搜尋引擎比較好找主文阿，標題之類的
 ```
 https://www.w3schools.com/html/html_layout.asp
 
@@ -176,14 +178,70 @@ Q : https://developer.mozilla.org/zh-TW/docs/Web/API/window/requestAnimationFram
 A : window.requestAnimationFrame()他會把裡面的值傳回一個參數，所以會帶入timeStep
 ```
 
-Q : ?是指什麼意思(App - blog)(canvus - pinpong)? <br>
-
-```
-A : 
-```
-
 Q : 我的伺服器為甚麼連不到? <br>
 
 ```
-A : 
+A : 可能是電腦問題，用deno沒辦法，但用node.js可以!!
+步驟如下:
+用node.js設伺服器
+npm install live-server//安裝live-server(wrong)
+npm install -g live-server //安裝live-server到本機(correct)
+
+live-server 建立伺服器
+
+如果不行，就用系統管理員身分執行下面指令
+Set-ExecutionPolicy RemoteSigned
+
+再次打live-server
+```
+
+Q : 正規表達式詳情
+
+```
+A : 正規表達式以/做開頭/作結尾，通常搭配match()作使用，以下例子順便講功能:
+EX(拿老師補充講解作例子)(開發人員工具) :
+> var re1 = / [0-9]+/g  // g 代表全域(全部)比對， [0-9]+ 代表有0~9，出現(1次以上)就顯示他
+undefined
+
+> var m= "ccc age:51 tel: 082-11111 email: xxx"
+undefined
+
+> var s = "ccc age:51 tel: 082-11111 email: xxx"
+undefined
+
+> s.match(re1)
+(3) ["51", "082", "11111") //結果只出現0~9的數字
+
+> var s2 = "51 ccc hello 77 snoopy"
+undefined
+
+> s2
+< "51 ccc hello 77 snoopy"
+
+>s2.match(re1)
+(2)["51","77")
+
+> s2.match(/^[0-9]+/)  // ^ 代表只比對字串開頭的字，遇到空格就停止比對
+["51", index: 0, input: "51 ccc hello 77 snoopy", groups: undefined]
+
+> s2.match(/^[0-9]+/g)  // 比對全部
+["51"]
+
+>s2.match(/[a-z]+$/) // $ 代表只比對字串結尾的字
+["snoopy", index: 16, input: "51 cec hello 77 snoopy", groups: undefined]
+
+> s2.match(/[a-z]+$/g)
+["snoopy"]
+
+>s2.match(/[0-9]?/) // ?代表比對0次或1次，不是比對全域，比對到了就停
+["5", index: 0, input: "51 ccc hello 77 snoopy", groups: undefined]
+
+s2.match(/[a-z]?/) // ?代表比對0次或1次，不是比對全域，比對到了就停
+["", index: 0, input: "51 ccc hello 77 snoopy", groups: undefined]
+
+>s2.match(/[0-9]?/g) // ?代表比對0次或1次，全部慢慢比對
+(23) ["5", "1", "", "", "", "", "", "", "", "", "", "", "", "7", "7", "", "", "", "", "", "", "", ""]
+
+如果要在/裡面加上一個/，就要用\/表示/
+?大多是用在那個東西在和不在都不影響程式的情況(EX: hash裡面的標籤/show或show都可以顯示，就可以這樣比對/\/?show/)
 ```

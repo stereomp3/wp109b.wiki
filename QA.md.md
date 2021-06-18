@@ -194,13 +194,13 @@ A : window.requestAnimationFrame()他會把裡面的值傳回一個參數，所�
 
 Q : 可不可以直接創造節點，再直接把他刪掉，用按鈕或滑鼠..
 
-A :  可以參考
+可以參考
 
 https://developer.mozilla.org/en-US/docs/Web/API/Node/removeChild <br>
 https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement <br>
 http://tcatche.site/2018/03/dom_native_elements_and_node_modify/#document-createElement <br>
 ```
-
+A :  
 ```
 
 Q : 我的伺服器為甚麼連不到? <br>

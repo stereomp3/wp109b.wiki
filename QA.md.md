@@ -67,6 +67,11 @@ A : 這個是可以不把<canvas>或是其他的物件寫在html裡面，直接�
 ```
 
 # 6/04
+Q : ${i}是什麼意思?(App - blog)
+
+```
+A : 這是會把${裡面的東西執行後再變成字串}
+```
 
 Q : 裡面的router後面的函數為甚麼不用加()? <br>
 
@@ -112,6 +117,20 @@ Q : app-sci裡面的src.js的init()解說
 
 ```
 A :
+argument是一個關鍵字，代表目前函式所有參數的陣列(偽)
+apply(f, [arg1,arg2])
+call(f, 1,2)
+function init() {
+    console.defaultLog = console.log.bind(console);//把console.log攔截，放到console.defaultLog
+    console.logs = [];
+    console.log = function(){
+        // default &  console.log()
+        console.defaultLog.apply(console, arguments);//第一個console是物件會被指定為目標函式中的 this，因為是console.log.bind(console)，所以this是console，argument指定代表console.defaultLog的值
+        // new & array data
+        // console.logs.push(Array.from(arguments));//放到console.logs矩陣裡面
+        console.logs.push(Array.from(arguments).join(''));//把陣列(偽)轉成陣列(真)，陣列(真)才可以用join的功能(變成字串)。
+    }    
+}
 ```
 
 # problem:
@@ -198,7 +217,7 @@ Q : 可不可以直接創造節點，再直接把他刪掉，用按鈕或滑鼠.
 
 https://developer.mozilla.org/en-US/docs/Web/API/Node/removeChild <br>
 https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement <br>
-http://tcatche.site/2018/03/dom_native_elements_and_node_modify/#document-createElement <br>
+**http://tcatche.site/2018/03/dom_native_elements_and_node_modify/#document-createElement (最推薦!)** <br>
 ```
 A :  
 ```

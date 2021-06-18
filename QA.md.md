@@ -100,6 +100,20 @@ A : div可以表達所有那些section，aside，article，footer，nav，header
 ```
 https://www.w3schools.com/html/html_layout.asp
 
+# 6/11
+
+Q : JSON是代表什麼? 
+
+```
+A : 跟document和window都是物件，這個是用來轉物件變字串，字串變物件
+```
+
+Q : app-sci裡面的src.js的init()解說
+
+```
+A :
+```
+
 # problem:
 
 ```
@@ -176,6 +190,17 @@ Q : https://developer.mozilla.org/zh-TW/docs/Web/API/window/requestAnimationFram
 
 ```
 A : window.requestAnimationFrame()他會把裡面的值傳回一個參數，所以會帶入timeStep
+```
+
+Q : 可不可以直接創造節點，再直接把他刪掉，用按鈕或滑鼠..
+
+A :  可以參考
+
+https://developer.mozilla.org/en-US/docs/Web/API/Node/removeChild
+https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement
+http://tcatche.site/2018/03/dom_native_elements_and_node_modify/#document-createElement
+```
+
 ```
 
 Q : 我的伺服器為甚麼連不到? <br>

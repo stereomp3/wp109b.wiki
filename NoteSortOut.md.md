@@ -3132,6 +3132,21 @@ const Ui = {};
 ## [W3Schools How To](https://www.w3schools.com/howto/default.asp)
 這周基本在介紹排版功能和一些按鈕特效及選單，特殊功能在下方介紹
 
+* 好用小功能!
+
+  * `transition: width .5s;` 可以讓畫面慢慢從左出來(0.5秒)，可以指定是width還是padding或margin都可以
+  * `overflow: hidden;` 可以讓區域裡面的內容不會超過區域，可以指定x或y(overflow-x: hidden;)
+  * `marginLeft:50px`可以善用margin讓HTML元素移到適合位置
+  * `border-bottom: 3px solid red;` 可以給元素加上底線
+  * `opacity: 0.6;` 可以調透明度，增加層次感
+  * `background-image: url("??.png");` 可以把區域內的背景放置那張圖
+  * `position: static` 可以無視flaot，stiky則是無視float加上fixed
+  * `border-radius: 50%;` 可以使用圓形外框
+  * `filter: grayscale(%)` 黑白程度100%為純黑白
+  * `filter: blur(px)` 0為原始圖案，數字越高越模糊
+  * `.class1 :hover` 可以在鼠標移上去時觸發
+  * `transform: scaleX(-1)` 可以翻轉圖片
+
 * 可以使用font-awesome第4版，裡面有很多圖示，可以美化畫面
 ```
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> //引用CSS
@@ -3254,21 +3269,6 @@ vh //相對高度的百分之幾，很像%
 offsetWidth指的是HTML元素不包含margin的width
 offsetHeight指的是HTML元素不包含margin的heigh
 ```
-
-* 好用小功能!
-
-`transition: width .5s;` 可以讓畫面慢慢從左出來(0.5秒)，可以指定是width還是padding或margin都可以
-`overflow: hidden;` 可以讓區域裡面的內容不會超過區域，可以指定x或y(overflow-x: hidden;)
-`marginLeft:50px`可以善用margin讓HTML元素移到適合位置
-`border-bottom: 3px solid red;` 可以給元素加上底線
-`opacity: 0.6;` 可以調透明度，增加層次感
-`background-image: url("??.png");` 可以把區域內的背景放置那張圖
-`position: static` 可以無視flaot，stiky則是無視float加上fixed
-`border-radius: 50%;` 可以使用圓形外框
-`filter: grayscale(%)` 黑白程度100%為純黑白
-`filter: blur(px)` 0為原始圖案，數字越高越模糊
-`.class1 :hover` 可以在鼠標移上去時觸發
-`transform: scaleX(-1)` 可以翻轉圖片
 
 <hr/><hr/>
 

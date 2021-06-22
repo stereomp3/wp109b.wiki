@@ -217,7 +217,7 @@ Q : 可不可以直接創造節點，再直接把他刪掉，用按鈕或滑鼠.
 
 https://developer.mozilla.org/en-US/docs/Web/API/Node/removeChild <br>
 https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement <br>
-**http://tcatche.site/2018/03/dom_native_elements_and_node_modify/#document-createElement (最推薦!)** <br>
+http://tcatche.site/2018/03/dom_native_elements_and_node_modify/#document-createElement (難!) <br>
 ```
 A :  
 ```

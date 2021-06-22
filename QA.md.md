@@ -220,6 +220,33 @@ https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement <br>
 http://tcatche.site/2018/03/dom_native_elements_and_node_modify/#document-createElement (難!) <br>
 ```
 A :  
+function createNew(){
+                  //使用createElement創造節點
+    var newDiv = document.createElement('div'); 
+
+                 //使用createTextNode可以輸入文字，可加可不加
+    var newContent = document.createTextNode("hellow world");
+
+                 //使用appendChild把文字放入新建div裡面
+    newDiv.appendChild(newContent);
+
+                 //把新建div加上class
+    newDiv.className = "target"
+                
+                 //指定在某個元素前面顯示新建div
+    const currentDiv = document.getElementById("div1");    
+    document.getElementById("main").insertBefore(newDiv, currentDiv); //newDiv插在currentDiv(id為div1)的前面，指定範圍在main裡面
+}
+
+function deletNew(){
+                //把要刪掉的主體的parent叫出來
+    let Main = document.getElementById("main");
+
+                //如果parent有child就刪掉第一個child
+    if (Main.firstChild) {
+        Main.removeChild(Main.firstChild);
+    }
+}
 ```
 
 Q : 我的伺服器為甚麼連不到? <br>

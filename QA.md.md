@@ -238,6 +238,7 @@ function createNew(){
     document.getElementById("main").insertBefore(newDiv, currentDiv); //newDiv插在currentDiv(id為div1)的前面，指定範圍在main裡面
 }
 
+//刪掉parent 裡面的child(只能指定範圍內的第一個和最後一個)
 function deletNew(){
                 //把要刪掉的主體的parent叫出來
     let Main = document.getElementById("main");
@@ -245,6 +246,14 @@ function deletNew(){
                 //如果parent有child就刪掉第一個child
     if (Main.firstChild) {
         Main.removeChild(Main.firstChild);
+    }
+}
+
+//刪掉選定的那個
+function Delete(){
+    let Main = document.querySelectorAll("#paintBoard img")[0]
+    if (Main) {
+        Main.parentNode.removeChild(Main);
     }
 }
 ```

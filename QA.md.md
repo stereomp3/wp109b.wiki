@@ -113,7 +113,7 @@ Q : JSON是代表什麼?
 A : 跟document和window都是物件，這個是用來轉物件變字串，字串變物件
 ```
 
-Q : app-sci裡面的src.js的init()解說
+Q : app-sci裡面的src.js的init()解說 & console.log.apply
 
 ```
 A :

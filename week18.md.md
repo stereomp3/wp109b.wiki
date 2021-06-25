@@ -12,8 +12,12 @@
 2. 網站設計進階 (Server) -- https://gitlab.com/ccc109/ws
    * deno -- https://deno.land/
    * oak -- https://github.com/oakserver/oak
+   * 進階技術 (如果要走網頁，可以大4再修，取得最新資訊)
+      * React.js -- https://zh-hant.reactjs.org/tutorial/tutorial.html
+      * Node.js -- https://nodejs.org/en/
+      * deno -- https://deno.land/
 
-3. 進階技術 (如果要走網頁，可以大4再修，取得最新資訊)
-   * React.js -- https://zh-hant.reactjs.org/tutorial/tutorial.html
-   * Node.js -- https://nodejs.org/en/
-   * deno -- https://deno.land/
+3. 資工出路
+   * IC設計產業、通訊產業、半導體產業、網路產業、電腦遊戲產業、數位內容產業、手機產業、資訊家電產業…等
+   * 從事軟體設計工程師、IC測試工程師、IC設計工程師、網路管理工程師、系統分析師、系統整合工程師、資訊安全工程師
+   * 網頁設計師、動畫工程師、資料庫工程師、韌體工程師

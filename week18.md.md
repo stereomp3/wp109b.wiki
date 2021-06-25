@@ -12,3 +12,8 @@
 2. 網站設計進階 (Server) -- https://gitlab.com/ccc109/ws
    * deno -- https://deno.land/
    * oak -- https://github.com/oakserver/oak
+
+3. 進階技術(如果要走網頁，可以大4再修，取得最新資訊)
+   * React.js -- https://zh-hant.reactjs.org/tutorial/tutorial.html
+   * Node.js -- https://nodejs.org/en/
+   * deno -- https://deno.land/

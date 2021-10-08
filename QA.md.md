@@ -26,7 +26,7 @@ A : mouse event，callback函數
 
 Q : pingpong裡面球的 ? 和 :是什麼意思 <br>
 
-```
+```js
 A : 就是if...else...(?...:...)的意思
 EX : 
 var x = 3, y = 5
@@ -38,7 +38,7 @@ console.log(x, y)//這個會印出5，因為a>b才會印出a
 ```
 
 Q : 
-```
+```js
 function getMousePos(canvas, evt) {
         var rect = canvas.getBoundingClientRect();//方法返回元素的大小及其相對於窗口的位置
         return {
@@ -81,7 +81,7 @@ A : 因為他只是對應的格式，要對應後面的 for (let [regexp, f] of 
 
 Q : window.onhashchange的funtion裡for的regexp <br>
 
-```
+```js
 A : 函式長這樣
 window.onhashchange = function () {
   var hash = window.location.hash.trim().substring(1)//把hash標籤的空白去掉再從第2個字開始取
@@ -98,7 +98,7 @@ window.onhashchange = function () {
 
 Q : section的功能和div的功能 <br>
 
-```
+```js
 A : div可以表達所有那些section，aside，article，footer，nav，header...
 不使用div就只是讓爬文的人比較難找文章內容，整體來說沒什麼差。
 不過當初設計這些的目的就是讓爬蟲和搜尋引擎比較好找主文阿，標題之類的
@@ -115,7 +115,7 @@ A : 跟document和window都是物件，這個是用來轉物件變字串，字�
 
 Q : app-sci裡面的src.js的init()解說 & console.log.apply
 
-```
+```js
 A :
 argument是一個關鍵字，代表目前函式所有參數的陣列(偽)
 apply(f, [arg1,arg2])
@@ -135,7 +135,7 @@ function init() {
 
 # problem:
 
-```
+```js
 A : <br>
 lang 是代表預設語言 <br>
 charset="utf-8" , 沒寫的話有些瀏覽器會以為是別種編碼，例如 ISO8859-1，於是就會顯示錯誤，變成亂碼！ <br>
@@ -145,14 +145,14 @@ iframe 是網頁裡的一個嵌入視窗，可以嵌入顯示另一頁的內容�
 
 Q : keycode好像被淘汰了，有甚麼可以取代的?? <br>
 
-```
+```js
 A : https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code
 把event.keycod(用數字決定按鍵)改成event.code(用Key?決定按鍵)
 ```
 
 **Q : 如何控制window.requestAnimationFrame(loop, canvas);的速度??** <br>
 
-```
+```js
 A : 設callback變數
 EX :
 var fps, fpsInterval, startTime, timestamp = Date.now(), preTimestamp, progress;
@@ -218,7 +218,7 @@ Q : 可不可以直接創造節點，再直接把他刪掉，用按鈕或滑鼠.
 https://developer.mozilla.org/en-US/docs/Web/API/Node/removeChild <br>
 https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement <br>
 http://tcatche.site/2018/03/dom_native_elements_and_node_modify/#document-createElement (難!) <br>
-```
+```js
 A :  
 function createNew(){
                   //使用createElement創造節點
@@ -277,7 +277,7 @@ Set-ExecutionPolicy RemoteSigned
 
 ## 正規表達式詳情
 
-```
+```js
 A : 正規表達式以/做開頭/作結尾，通常搭配match()作使用，以下例子順便講功能:
 EX(拿老師補充講解作例子)(開發人員工具) :
 

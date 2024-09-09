@@ -4,10 +4,6 @@ download docx note [網頁設計第一周.docx](https://github.com/stereomp3/wp1
 
 # 第一周筆記
 
-可以寫成:  $ y=ax+b $
-
-==key==
-
 ##超連結
 
 ```html

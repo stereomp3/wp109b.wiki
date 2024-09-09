@@ -3,7 +3,7 @@ download docx note [網頁設計第一周.docx](https://github.com/stereomp3/wp1
 <hr/><hr/>
 
 # 第一周筆記
-
+$ \Gamma(z) = \int_0^\infty t^{z-1}e^{-t}dt\,. $
 ##超連結
 
 ```html
